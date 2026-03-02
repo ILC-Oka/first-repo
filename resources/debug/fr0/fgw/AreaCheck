@@ -1,0 +1,114 @@
+#!/bin/bash
+#FGWサービスの通信ポートA、ポートBの準備状態を監視し、
+#接続状態をTRエリア（Transfer Register）に反映する
+
+# TR1001への書き込み（全体接続状態：0=準備完了, 1=準備中/エラー）
+function wTR1001() {
+	/fr0/fgw/fisend -p 0.0.0 -d 01028a03e9000001$1 >/dev/null
+}
+# TR1950への書き込み（ポートA状態：0=準備完了, 1=準備中）
+function wTR1950() {
+	/fr0/fgw/fisend -p 0.0.0 -d 01028a079e000001$1 >/dev/null
+}
+# TR1951への書き込み（ポートB状態：0=準備完了, 1=準備中）
+function wTR1951() {
+	/fr0/fgw/fisend -p 0.0.0 -d 01028a079f000001$1 >/dev/null
+}
+# ポート状態確認関数：0501コマンド（Node Status Read）を使用してポートの準備状態を取得
+function exec0501() {
+	# fisendでポート状態を問い合わせ（8行目の5-6文字目を抽出）
+	x=`/fr0/fgw/fisend -p $1.1.0 -d 0501|sed -n 8p|awk '{print $5$6}'`
+	# レスポンスが空の場合はFFFF（未接続）を設定
+	if [ -z ${x} ] ; then
+		x=FFFF
+	fi
+	# 状態コードを返す（0000=準備完了, その他=準備中/エラー）
+	printf ${x}
+}
+
+# 一時ファイルのパス設定
+SV=/var/volatile/tmp/ac.svc
+# FgwAPT.iniから有効なサービス一覧を抽出
+grep -w "Services" /fr0/etc/FgwAPT.ini >${SV} 
+
+# 各サービスの使用状況をチェック（文字数で判定：使用中なら文字数>0）：末尾の数字はポート番号を示す
+HLK0=` grep -w "HLK0"  ${SV}|wc -c`
+HLK1=` grep -w "HLK1"  ${SV}|wc -c`
+NTLK0=`grep -w "NTLK0" ${SV}|wc -c`
+NTLK1=`grep -w "NTLK1" ${SV}|wc -c`
+MVEN0=`grep -w "MVEN0" ${SV}|wc -c`
+MVEN1=`grep -w "MVEN1" ${SV}|wc -c`
+
+# ポートA（0番系）とポートB（1番系）にグループ分け
+useA=`expr ${HLK0} + ${NTLK0} + ${MVEN0}`
+useB=`expr ${HLK1} + ${NTLK1} + ${MVEN1}`
+
+# チェック対象フラグ（0になるまで監視を継続）
+chkA=${useA}
+chkB=${useB}
+
+# 1 : portA is not ready ( portB is ready or not used)
+# 2 : portB is not ready ( portA is ready or not used)
+# 3 : both portA and portB are not ready 
+#=============================================================================
+# 接続状態監視メインループ
+# 各ポートが準備完了するまで継続的に監視
+#=============================================================================
+# 監視継続条件：ポートAまたはポートBのいずれかが未準備の間
+while [ ${chkA} -gt 0 -o ${chkB} -gt 0 ]
+do
+	# ポートA（111）の状態確認
+	if [ ${chkA} -gt 0 ] ; then
+		# ポートA（ノード111）の状態を取得
+		r=`exec0501 111`
+		if [ "${r}" = "0000" ] ; then
+			echo "AreaCheck: portA is ready"
+			chkA=0
+			# TR1950に準備完了（0）を書き込み
+			wTR1950 0000
+		else
+			# TR1950に準備中（1）を書き込み
+			wTR1950 0001
+		fi
+		usleep 10000
+	fi
+
+	# ポートB（112）の状態確認
+	if [ ${chkB} -gt 0 ] ; then
+		# ポートB（ノード112）の状態を取得
+		r=`exec0501 112`
+		if [ "${r}" = "0000" ] ; then
+			echo "AreaCheck: portB is ready"
+			chkB=0
+			# TR1951に準備完了（0）を書き込み
+			wTR1951 0000
+		else
+			# TR1951に準備中（1）を書き込み
+			wTR1951 0001
+		fi
+		usleep 10000
+	fi
+
+	# 全体状態の更新
+	if [ ${chkA} -eq 0 -a ${chkB} -eq 0 ]; then
+		# 両ポート準備完了 → 全体OK
+		wTR1001 0000		
+	else
+		# いずれかが準備中 → 全体準備中
+		wTR1001 0001
+	fi	
+
+	sleep 1s
+done
+
+#=============================================================================
+# 最終状態設定
+# ポートA、Bが両方とも未使用の場合の初期化処理
+# 接続画面が不要な場合でも正常状態として設定
+#=============================================================================
+wTR1950 0000    # ポートA準備完了に設定
+wTR1951 0000    # ポートB準備完了に設定
+wTR1001 0000    # 全体準備完了に設定
+
+echo AreaCheck: set 0
+

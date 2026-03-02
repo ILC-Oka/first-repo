@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{79087d9c-9b1a-4f0b-87df-4324dfce64f0}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\GPIMenu">
+      <UniqueIdentifier>{41bd5bc3-0877-4f5b-a727-18d50bec2ec6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{e36d90af-baec-4b87-8acc-6a3fc03e3765}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\ArabicConverter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpiaborterror.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpibegindraw.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\GPIBitBlt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpidbsemphore.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpidisplay.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpienddraw.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpievent.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpiex.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpifillrect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\GPIGetFunctionAddress.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpiimage.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimemory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimoveblock.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimzoomsetting.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpiplotline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpipreprocessstring.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpiwinfont.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimcapturescreen.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimclosewindow.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimexchangelocale.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimmenu.cpp">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimopenwindow.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimresource.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimscenarioimplement.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimscreen.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimselectanimation.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gpimshowpanel.c">
+      <Filter>Source Files\GPIMenu</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\..\gpi.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\ArabicConverter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gpidefine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gpimenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

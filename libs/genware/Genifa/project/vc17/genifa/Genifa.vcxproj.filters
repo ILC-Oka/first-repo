@@ -1,0 +1,687 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2b3a9192-b3e8-43a0-930c-261f4052ec13}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\GDraw">
+      <UniqueIdentifier>{4c631c6b-f982-427b-9628-b687e712e14a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GLine">
+      <UniqueIdentifier>{87d84822-694f-4a78-bc6a-aa0110a5609c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GPoint">
+      <UniqueIdentifier>{22ce07b6-4164-435c-8877-3d49ee7f4c65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GPoly">
+      <UniqueIdentifier>{73a68b49-fb1e-4c99-8f99-0c95ea882cd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GRect">
+      <UniqueIdentifier>{998742b9-3739-471e-87b2-1df3e07ec4e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GFont">
+      <UniqueIdentifier>{5a504165-1e8a-4e16-812c-71f5a62b58eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GResource">
+      <UniqueIdentifier>{f3ce1c5f-c5ce-48cb-bc55-6edc8c84476f}</UniqueIdentifier>
+      <Extensions>c</Extensions>
+    </Filter>
+    <Filter Include="Source Files\GEvent">
+      <UniqueIdentifier>{0427f741-1e7d-4ba4-8271-41af9a82b98b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GMemory">
+      <UniqueIdentifier>{3e3dbed9-6176-4a96-a5f6-3a0799110746}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GTask">
+      <UniqueIdentifier>{ca83edbd-4dd3-4b2a-9a42-40b9930a83a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{f848c960-954e-4f48-b747-3e4753c480b7}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\source\util\VersionInfo.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDBeginDraw.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdbitblt.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdbitblttransform.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDCalcBorderRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDChangeDrawFuncTable.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdclearchangepalettedata.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDCloseDrawHandle.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdcreateddbpal.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdcreatevram.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDCreateVVram.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDefineFillPattern.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDefinePenDash.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gddeletevram.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawArc.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawBezier.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionCursorString.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionString.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gddrawcaptionstringlinedispmode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionStringResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCurve.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawDashLine.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawDashOval.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawGrf.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawGrfZoom.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawImage.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawImageResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawLine.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawLineJoin.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawNodashOval.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOval.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOvalBorder.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOvalBorderResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhyArc.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhyConditionalOval.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrf.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrfDDB.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfDDBNoCompress.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrfDIB.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfDIBNoCompress.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfNoClipDIBNoCompress.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalLine.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalLineRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrf.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrfDDB.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrfDIB.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalPatternRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalSolidRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhySolidOval.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPie.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPoly.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRectBorder.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRectBorderResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawResourceStringID.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawSolidLine.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawString.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawStringResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawWideLine.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdeffect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdeffectsetalpha.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDEndDraw.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDFillPoly.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDFlushScreen.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetCharHeight.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetCharWidth.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcolormask.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcurrentframebuffer.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcursortype.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetfitimage.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetfitrect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetlayerparam.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetNextChar.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPalette.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPixel.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPrevChar.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetStringLength.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetStringWidth.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgettextleading.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetvram.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdgetvramhandle.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDGlobalError.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDInceptClipRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDInitPlatform.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDLineTo.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDLineToPoly.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDMoveTo.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDOffsetLocalOrigin.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDOpenDrawHandle.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDOvalMap.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDQueryError.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDQuitPlatform.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdreleasevramhandle.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdselectframebuffer.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetBackColor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetBrush.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetchangepalettedata.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetClipRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetcolormask.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetcolormode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetDisplay.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetDrawingMode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetError.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillAttribute.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillColor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillPattern.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetfitimage.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetfitrect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFont.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetForeColor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetlayerparam.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetLocalMode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoptioncolor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoutlinecolor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoutputselect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPalette.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenColor.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenDash.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenJoin.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenSize.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPixel.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetSimpleFont.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetSimpleFontResource.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetTextAlign.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsettextleading.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetTextMode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetVirtualMode.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetVirtualRect.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdsetvram.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdshowcaret.c">
+      <Filter>Source Files\GDraw</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLClipLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLDuplicateLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLGetLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLMapLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLOffsetLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLPhysicalToVirtualLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLSetLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GLine\GLVirtualToPhysicalLine.c">
+      <Filter>Source Files\GLine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTDuplicatePoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTGetPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapToScreenPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapToVirtualPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTOffsetPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTPhysicalToVirtualPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTSetPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoint\GPTVirtualToPhysicalPoint.c">
+      <Filter>Source Files\GPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPGetPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPMapPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPOffsetPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPPhysicalToVirtualPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPSetPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GPoly\GPVirtualToPhysicalPoly.c">
+      <Filter>Source Files\GPoly</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\grect\gbgetbound.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\grect\gbgetrect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\grect\gbsetbound.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\grect\gbsetrect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRCheckRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRDuplicateRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GREqualRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRGetRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRInceptRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRMapRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRMapToScreenRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRMapToVirtualRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GROffsetRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRPhysicalToVirtualRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRPointInRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRResizeRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRRestRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRSetRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRShiftRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRUnionRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GRect\GRVirtualToPhysicalRect.c">
+      <Filter>Source Files\GRect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontAttribute.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontCount.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontInformation.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontUserAttribute.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFGetSize.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFLoadFont.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFReleaseFont.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFSetFontAttribute.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFSetFontUserAttribute.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GFont\GFSetSize.c">
+      <Filter>Source Files\GFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gdraw\gdeffectblendmask.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gresource\grcloadblendmask.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadBorder.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gresource\grcloadchangepalettedata.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadFont.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadImage.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gresource\grcloadincreasetable.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gresource\grcloadlayer.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadLocaleFont.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadLocaleString.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gresource\grcloadnumbitmapdata.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadPalette.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadString.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLocale.c">
+      <Filter>Source Files\GResource</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gevent\gevent.c">
+      <Filter>Source Files\GEvent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gevent\geventMS.c">
+      <Filter>Source Files\GEvent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GEvent\GTimer.c">
+      <Filter>Source Files\GEvent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gmemory\gmmemory.c">
+      <Filter>Source Files\GMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gmemory\gmmemoryMS.c">
+      <Filter>Source Files\GMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gtask\gtask.c">
+      <Filter>Source Files\GTask</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\INCLUDE\BZRCOIF.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\DrawFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\genifa.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GEvent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\gprivate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gutility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\ovalparam.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\RLE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

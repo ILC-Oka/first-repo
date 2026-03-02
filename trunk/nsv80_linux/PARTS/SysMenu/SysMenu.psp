@@ -1,0 +1,15 @@
+;Microware Hawk Project Space File (do not remove or modify this line)
+[State]
+StateWindowFrame=109,11,768,537,0x43097fca
+_StateHistory=PROJECTS,'.\SysMenu.pjt'
+_RestoreProject='.\SysMenu.pjt'
+ProjSpaceFlags=0x00000000, 1
+
+[Project]
+ConfigSetUserWorkspace=''
+ConfigSetUserWorkspaceParser=''
+ConfigSetUserWorkspaceTimeStamp=0
+ConfigSetUserWorkspaceAutoSync=0
+
+[Project.".\SysMenu.pjt"]
+

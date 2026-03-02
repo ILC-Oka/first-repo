@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Gpi", "Gpi.vcxproj", "{76974EDF-CC30-47FD-B4BA-713CDBB889BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug Layer|Win32 = Debug Layer|Win32
+		Debug Unicode Layer|Win32 = Debug Unicode Layer|Win32
+		Release Layer|Win32 = Release Layer|Win32
+		Release Unicode Layer|Win32 = Release Unicode Layer|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Layer|Win32.ActiveCfg = Debug Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Layer|Win32.Build.0 = Debug Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode Layer|Win32.ActiveCfg = Debug Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode Layer|Win32.Build.0 = Debug Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Layer|Win32.ActiveCfg = Release Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Layer|Win32.Build.0 = Release Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode Layer|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode Layer|Win32.Build.0 = Release Unicode Layer|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D43C1C88-4B6C-439D-B93B-78B57D69EC54}
+	EndGlobalSection
+EndGlobal

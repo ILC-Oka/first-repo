@@ -1,0 +1,75 @@
+====================================================
+; (c) Copyright OMRON Corporation 1999,2019
+;     All Rights Reserved
+;======================================================
+[Services]
+Services=CPU_UNIT,ETN,ETN_CIP
+[RouteTable]
+LocalNetworks=(1,17)
+RelayNetworks=
+;
+[Priority]
+CPU_UNIT=23
+[Schedule]
+CPU_UNIT=OTHER
+[UnitID]
+CPU_UNIT=0
+USB=19
+ETN=17
+CLK=18
+RUT0=21
+RUT1=25
+HLK0=31
+MVEN0=31
+HSV0=32
+NTLK0=34
+HLK1=35
+MVEN1=35
+HSV1=36
+NTLK1=39
+APETN=40
+BCR0=42
+MEMLINK0=43
+MPRO0=44
+THERMO0=45
+CWAYF0=45
+BCR1=47
+MEMLINK1=48
+MPRO1=49
+THERMO1=50
+CWAYF1=50
+RUN=51
+FINSAPT=53
+HSVM0=61
+HSVM1=62
+;-------------------------------------------------------
+; CPU_UNIT
+;-------------------------------------------------------
+[CPU_UNIT]
+ImagePath=CPU_UNIT
+TerminateType=Signal
+TerminateData=2
+StartType=auto
+HardwareType=
+HardwareVersion=
+RtcSetCommand=rtc -ls hw
+;........................
+; MEMORY ALIASES
+;........................
+MemoryAliases=$B,$W,$L,$TR,$HB,$HW,$GB,$GW
+$B=00
+$W=02
+$SB=04
+$SW=06
+$L=08
+$TR=0A
+$HB=0C
+$HW=0E
+$A=10
+$SE=12
+$GB=12
+$GW=14
+;-------------------------------------------------------
+; EventMemory
+;-------------------------------------------------------
+[EventMemory]

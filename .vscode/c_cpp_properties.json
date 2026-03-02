@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "NB_V1",
+                "_LINUX"
+            ]
+        }
+    ],
+    "version": 4
+}

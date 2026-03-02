@@ -1,0 +1,35 @@
+Source File,Function/Method,Test Case,Input Data,Expected Value
+FramSyncController.cpp,LoadConfig,正常な設定ファイル,Config="[BackupMemory]\nSyncIntervalMs=10000",同期間隔=10000
+FramSyncController.cpp,LoadConfig,不正なフォーマット,Config="[BackupMemory]\nSyncIntervalMs=abc",同期間隔=30000(デフォルト)
+FramSyncController.cpp,LoadConfig,負の値,Config="[BackupMemory]\nSyncIntervalMs=-100",同期間隔=30000(デフォルト)
+FramSyncController.cpp,LoadConfig,ゼロ,Config="[BackupMemory]\nSyncIntervalMs=0",同期間隔=30000(デフォルト)
+FramSyncController.cpp,LoadConfig,オーバーフロー値,Config="[BackupMemory]\nSyncIntervalMs=99999999999",同期間隔=30000(デフォルト)
+FramSyncController.cpp,LoadConfig,空ファイル,Config="",同期間隔=30000(デフォルト)
+FramSyncController.cpp,OnTimer,未経過,間隔=10000; 経過=9000,$SB62=変化なし
+FramSyncController.cpp,OnTimer,ちょうど経過,間隔=10000; 経過=10000,$SB62=ON; 経過時間リセット
+FramSyncController.cpp,OnTimer,超過経過,間隔=10000; 経過=11000,$SB62=ON; 経過時間リセット
+FramSyncController.cpp,OnTimer,タイマーラップアラウンド,間隔=10000; 前回=ULONG_MAX-5000; 現在=5000 (差分=10001),$SB62=ON
+FramSyncController.cpp,OnSystemCheck,ビットON,$SB62=TRUE,ExecuteBackendSync=呼び出される; $SB62=FALSE
+FramSyncController.cpp,OnSystemCheck,ビットOFF,$SB62=FALSE,ExecuteBackendSync=呼び出されない
+FramSyncController.cpp,FramSyncController,null環境,Env=NULL,ガード機能正常動作
+FramFileBackend.c,FramBackend_Init,新規ファイル,Path=/tmp/test.bin; Size=1024,ファイル作成成功; ゼロクリア; オープン成功
+FramFileBackend.c,FramBackend_Init,既存ファイル,Path=/tmp/existing.bin; Size=1024,ファイルオープン成功; 上書きなし
+FramFileBackend.c,FramBackend_Init,不正なパス,Path=/invalid/path,エラー
+FramFileBackend.c,FramBackend_Write,正常書き込み,Offset=0; Bytes=10; Data=0xAA...,書き込みサイズ=10; Dirty=1
+FramFileBackend.c,FramBackend_Write,範囲外書き込み,Offset=2000; Bytes=10 (上限=1024),書き込みサイズ=0
+FramFileBackend.c,FramBackend_Write,0バイト書き込み,Offset=0; Bytes=0,書き込みサイズ=0; Dirty変化なし
+FramFileBackend.c,FramBackend_Read,正常読み込み,Offset=0; Bytes=10,読み込みサイズ=10; データ一致
+FramFileBackend.c,FramBackend_Read,クリップ読み込み,Offset=1020; Bytes=10 (残4),読み込みサイズ=4; データ一致
+FramFileBackend.c,FramBackend_Read,0バイト読み込み,Offset=0; Bytes=0,読み込みサイズ=0
+FramFileBackend.c,FramBackend_Sync,Dirtyあり,Dirty=1,Sync呼び出し; Dirty=0
+FramFileBackend.c,FramBackend_Sync,Clean状態,Dirty=0,Sync呼び出されない
+FramFileBackend.c,FramBackend_Sync,強制同期,Dirty=0; Force=1,Sync呼び出し
+FramFileBackend.c,FramBackend_Init,再作成(サイズ不一致),既存サイズ=512; 要求サイズ=1024,ファイル再作成; 成功
+FramFileBackend.c,FramBackend_Init,二重初期化,Init呼び出し2回目,成功(何もしない)
+FramFileBackend.c,FramBackend_Init,引数エラー,Path=NULL or Size=0,エラー
+FramFileBackend.c,FramBackend_Read,範囲外読み込み,Offset=2000; Bytes=10 (上限=1024),読み込みサイズ=0
+FramFileBackend.c,FramBackend_Init,CreateFile-Open失敗,open()失敗,エラー
+FramFileBackend.c,FramBackend_Init,CreateFile-Write失敗,write()失敗,エラー
+FramFileBackend.c,FramBackend_Init,Mmap失敗,mmap()失敗,エラー
+FramFileBackend.c,FramBackend_Sync,Sync失敗,msync()失敗,エラー
+FramFileBackend.c,FramBackend_Init,メモリ確保失敗,新規作成時にcalloc失敗,エラー; ファイル削除

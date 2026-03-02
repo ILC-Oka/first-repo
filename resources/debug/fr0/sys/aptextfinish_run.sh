@@ -1,0 +1,1 @@
+***** aptextfinish_run.sh *****unlink -f rununlink -f trendprocunlink -f gzload

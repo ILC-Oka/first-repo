@@ -1,0 +1,879 @@
+﻿00001:NS
+00003:NS_CLIENT
+00004:%s DEBUG
+00005:Cursor mode OFF
+00006:Cursor mode ON
+00007:NS_CHILD
+00008:SELECT PROJECT
+00009:Open project
+00010:Project file(*.IPP)
+00011:%s-%s
+00012:%s-%s-%03d:%s
+00013:%s for OS-9 %s
+00014:NS-Runtime
+00020:NS HDCOPY
+02104:OK
+02105:Cancel
+02106:Abort(&A)
+02107:Retry(&R)
+02108:Ignore(&I)
+02109:Yes(&Y)
+02110:No(&N)
+02111:言語選択／Select Language
+02112:日本語／Japanese
+02113:英語／English
+02114:Main Unit
+02115:Drive
+02116:Memory Card
+05001:NS
+05002:NS_CHILD
+05004:NS_CHLDTK
+05005:NS_CHLDFULL
+05006:POPMENU
+05007:SYSDLG
+05008:MSGBOX
+05010:Retry
+05011:Cancel
+05012:Yes
+05013:No
+05014:OK
+05015:Abort
+05016:Ignore
+05019:PT Memory
+05020:Hardware
+05021:Memory Cardﾞ
+06001:Initialization failed[ERR:%d]
+06002:Signal occurred[ERR:%d]
+06006:Buffer overflow[ERR:%d]
+06008:No project data is registered. 
+Press OK button and download project data.
+06009:No project data is registered. 
+Press OK button and download project data.
+06010:Failed to create temporary file[ERR:%d]
+06011:No project data is registered. 
+Press OK button and download project data.
+10000:Out of memory[%u].
+10001:Window creation error.
+10002:Password error.
+10003:Password error more than 3 times. Password input canceled.
+10006:Communication open error. Quit?
+[PC:%u FUNC:%u ERR:%u PP:%u]
+10007:Communication error. Exit?
+[PC:%u FUNC:%u ERR:%u PP:%u]
+10008:Write operation is ignored.
+10009:Project open stopped.
+10010:Do you want to exit this test mode session?
+10011:CB size is out of range.
+10012:CW size is out of range.
+10013:Project file load error[ERR:%d].
+10014:Communication error[%d]. Quit?
+[Reopen PC:%u FUNC:%u ERR:%u PP:%u]
+10015:Cannot create a mutex object.
+10016:Load project files.
+10017:Cannot load the virtual keyboard library RK.DLL.
+10018:This RK.DLL is not the virtual keyboard library.
+10019:Cannot create the virtual keyboard dialog.
+10020:Cannot load the virtual keyboard library RTK.DLL.
+10021:This RTK.DLL is not the virtual keyboard library.
+10022:Cannot create the virtual keyboard dialog.
+10023:Page file load error.
+[Page:%d ERR:%d]
+10024:Set the system time?
+%do'clock %d minutes %dseconds
+10025:Set the system date?
+%d(year) %d(month) %d(day)
+10026:Incorrect date format.
+10027:Incorrect time format.
+10028:User DLL error.
+[DLL:%s FUNC:%s ERR:%d]
+10029:Cannot use the user DLL.
+[DLL:%s]
+10030:Too many user DLLs exist. The maximum size is %u.
+10031:User dll is not found.
+[DLL:%s]
+10032:User parts DLL not found.
+[DLL:%s PART:%s]
+10033:Communication error. Exit?
+[PC:%u CM:%u FUNC:%u ERR:%u PP:%u]
+10034:Are you sure you want to write?
+10035:Are you sure you want to quit?
+10036:Are you sure you want to shutdown the system?
+10037:Are you sure you want to write?
+[%s]
+10038:Out of upper range.
+[INPUT:%s LIMIT:%s]
+10039:Out of lower range.
+[INPUT:%s LIMIT:%s]
+10040:Free
+10041:Cannot set the system date.
+10042:Cannot set the system time.
+10043:Cannot load DLL.
+[%s]
+10044:Invalid DLL.
+[%s]
+10045:Too many local devices. The maximum size is %d points.
+10046:Invalid input data.
+[%s]
+10047:Trace buffer range is 1-%d.
+10048:Are you sure you want to start hard copy?
+10049:RUN already executing.
+10050:Too many popup windows.
+10051:Cannot open a popup window without a base window.
+10052:Are you sure you want to delete?
+10053:Are you sure you want to cancel?
+10054:Are you sure you want to print out?
+10055:Are you sure you want to start?
+10056:Are you sure you want to stop?
+10057:Are you sure you want to clear?
+10058:Are you sure you want to pause?
+10059:Are you sure you want to save to a file?
+10060:Completed.
+10061:File save error.
+10062:Interlock is ON.
+10063:Are you sure you want to read from a file?
+10064:Are you sure you want to read?
+10065:Are you sure you want to add?
+10066:Cannot add any more.
+10067:Test mode. Quit run..
+10068:Test mode.  Shutdown the system.
+10069:Test mode. Start hard copy.
+10070:Not supported during test mode.
+10071:File load error.
+10072:Project file load error[%s]
+10073:The Data File set in the Register Data Block dialog relating to Data Block Setting is not correct.
+Check the Data File again.
+10074:Initial Screen does not exist.
+Please set correct screen number in
+[Project] tab of the System Menu.
+10075:Failed to write to a file.
+10076:Failed to save data to CSV file in Destination Drive.
+Check the Memory card.
+10077:Saving data Completed.
+10078:Do you want to execute?
+10079:DT Occur.
+10080:TM Occu.
+10081:Occu.
+10083:Occur./Cancel
+10084:Occu./Can.
+10085:O/C
+10086:DT Cancel
+10088:TM Canc.
+10090:Canc.
+10091:DT Checked
+10093:TM Check
+10095:Check
+10096:Group
+10097:Grp
+10098:TY
+10099:T
+10100:Prio
+10101:Count
+10102:Appe1
+10103:Appe2
+10104:Appe3
+10105:Message
+10106:The project data is not for NSJ. 
+Press the OK button, and then 
+transfer the project data.
+10107:??
+10108:Do you want to exit?
+10109:The system will shut down after exit. Do you want to continue?
+10110:Cannot start the project because the model is not supported.
+Change the project model or transfer a project with supported model.
+Supported Model: %s
+10111:Old system program version. 
+Please upgrade the system program version.
+System Program: %1x.%02x
+Project Version:%1x.%02x
+10112:ﾄﾞﾗｲﾌﾞを認識できません。
+ﾄﾞﾗｲﾌﾞを確認してください
+11101:Addressing error exists in the screen, alarm, data log or macro.
+ Correct address setting by the NS-Designer.
+Screen No.:%d
+Allocation Host: %s
+MRES=%02X,SRES=%02X
+11102:Time-out error occurs while downloading by the following case:
+- Disconnection of the connecting cable
+- Stopped host
+- Incorrect time-out period
+
+Allocation Host: %s 
+
+11103:Communication error detected while downloading by the following case:
+- Corrupted data by noise
+- Transmit error by the host
+
+Allocation Host: %s 
+
+11104:MRES=%02X,SRES=%02X
+11105:Addressing error exists in the screen, alarm, data log or macro.
+ Correct address setting by the NS-Designer.
+Screen No.:%d
+Allocation Host: %s
+Allocation address:%s
+MRES=%02X,SRES=%02X
+11106:Failed to read host registration. 
+Correct host registration with NS-Designer. 
+Then, press OK and download project data.
+11107:Communication error detected while uploading by the following case:
+- Corrupted data by noise
+- Transmit error by the host
+Allocation Host:%s
+
+11108:Time-out error occurred while writing by the following case:
+- Disconnection of the connecting cable
+- Stopped host
+- Incorrect time-out period
+
+ Allocation Host: %s
+
+11109:Time-out error occurred while writing by the following case:
+- Disconnection of the connecting cable
+- Stopped host
+- Incorrect time-out period
+
+ Allocation Host: %s
+
+11110:Communication error detected while writing by the following case:
+- Corrupted data by noise
+- Transmit error by the host
+
+ Allocation Host: %s
+
+11111:Communication error detected while writing by the following case:
+- Corrupted data by noise
+- Transmit error by the host
+
+ Allocation Host: %s
+
+11112:Show the current logging graph
+11113:Delete the read graph
+11114:Stop logging data before reading the CSV file.
+11115:The file cannot be read because 
+log points exceed the setting. 
+Please clear the Log data in 
+order to read a CSV file.
+
+11116:Loading files.
+11117:No project data is registered.
+Press OK button and download project data.
+15000:An error occurred during macro execution.
+Check the macro program of the appropriate
+object ID and the connection with the host.
+15001:Incorrect program
+15002:0 division occurs
+15003:BCD code error
+15004:Argument value error
+16000:Page(%d) ID(%d) (%s)
+16001:Do you want to stop fixed cycle execution macro?
+16010:When loading a project
+16011:When unloading a project
+16012:Project-fixed cycle
+16013:Project-fixed time
+16014:When loading a screen
+16015:When unloading a screen
+16016:Screen-fixed cycle
+16017:Touch ON timing
+16018:Touch OFF timing
+16019:Before inputting numeral/string
+16020:Before writing numeral/string
+16021:After writing numeral/string
+16022:When changing numeral/string
+16023:When selecting a list
+16024: 
+16025: 
+16026: 
+16027:When pressing a display area
+16028:When selecting an alarm/event
+16029: 
+16030:Alarm/Event ON timing
+16031:Alarm/Event OFF timing
+17000:You may safely remove the Memory Card.
+17001:Falid to stop the Memory Card.It is not ready to remove.
+20002:Failed to secure the area for video information.
+20003:Failed to read video setting file.
+20004:Failed to save video setting file.
+20005:Failed to initialize video board.
+20010:Video board is not installed.
+20011:Parameter of Video board setting is incorrect.
+20012:Video Board is not mounted on the PT or an error occurred. 
+Although Video Display exists on the screen the object will
+not be displayed correctly.
+20013:The mounted video board and the settings do not match.
+Please check the video board or settings.
+20020:Can not use video input function.
+Confirm setting.
+20022:Can not write to Memory card.
+20023:Failed to execute video capture.
+20024:Memory insufficient. Video Capture failed.
+20025:Capturing image(s) on Video Display not completed.
+20026:Video setting was written.
+20063:日曜日
+20064:月曜日
+20065:火曜日
+20066:水曜日
+20067:木曜日
+20068:金曜日
+20069:土曜日
+20070:Sunday
+20071:Monday
+20072:Tuesday
+20073:Wednesday
+20074:Thursday
+20075:Friday
+20076:Saturday
+20077:午前
+20078:午後
+20079:AM
+20080:PM
+20081:January
+20082:February
+20083:March
+20084:April
+20085:May
+20086:June
+20087:July
+20088:August
+20089:September
+20090:October
+20091:November
+20092:December
+20101:F6
+20102:F7
+20103:F8
+20104:F9
+20105:File -> PLC
+20106:PLC -> File
+20107:Record Delete
+20108:File -> NS
+20109:NS -> File
+20110:NS -> PLC
+20111:PLC -> NS
+20112:Record Comment
+20113:Do NOT remove
+20114:Ready to Remove
+20201: High alarm
+20202: Middle alarm
+20203: Low alarm
+20204: Event
+20211:None
+20221:%04d/%02d/%02d %02d:%02d:%02d Ope.     Page:%04d   Obj ID:%04d %-22s
+
+20222:%04d/%02d/%02d %02d:%02d:%02d Switch  From P.:%04d To P. :%04d
+
+20223:%04d/%02d/%02d %02d:%02d:%02d Macro    Page:%04d   Obj ID:%04d %-22s
+
+20224:%04d Ope.     Page:%04d   Obj ID:%04d %-22s
+
+20225:%04d Switch  From P.:%04d To P. :%04d                       
+
+20226:%04d Macro    Page:%04d   Obj ID:%04d %-22s
+
+20231:Command succeeded
+20232:Local Node Error
+20233:Destination Node Error
+20234:Controller Error
+20235:Service Unsupported
+20236:Routing Table Error
+20237:Command Format Error
+20238:Parameter Error
+20239:Read not possible
+20240:書き込み不可            
+20241:動作モード不一致        
+20242:該当ユニット無し        
+20243:開始／停止実行不可      
+20244:ユニット異常            
+20245:コマンドエラー          
+20246:アクセス管理エラー      
+20247:アボート                
+20248:通信異常                
+20251:レスポンスタイムアウト  
+20299:Error Code Unknown
+20300:Select source.
+20301:Select destination.
+20302:
+[ DataBlock (%d) CSV File ]
+20303:Although Data Block Table exists on the screen,
+failed to read CSV file to display on Data Block Table.
+20304:
+[ DataBlock (%d) CSV File ]
+The object will not be displayed correctly.
+20305:Do you want to delete the selected record?
+20331:Can not write to Memory card.
+Confirm that Memory card is inserted.
+20355:Keyboardﾞ
+20356:Kanji Keyboard
+20357:Keyboardﾞ
+20358:Kanji Keyboardﾞ
+20371:Keyboard
+20372:Passwordﾞ
+20373:Date setting
+20374:Date setting
+20375:Time setting
+20376:Time setting
+20377:IP Address Table
+20378:Host Selection
+20379:Mode Change
+20380:CH Type Selection
+20381:JUMP
+20382:SwitchBox
+20383:SwitchBox
+20384:SwitchBox
+20401:発生日時
+20402:解除日時
+20403:ﾒｯｾｰｼﾞ
+20404:最新発生日時
+20405:最新解除日時
+20406:回数
+20407:履歴種別
+20408:項目1
+20409:項目2
+20410:項目3
+20411:ﾍﾟｰｼﾞ番号
+20412:部品ID
+20413:ﾏｸﾛID
+20414:ｴﾗｰ種別
+20415:先page:
+20416:元page:
+20417:画面遷移
+20418:操作
+20419:ﾏｸﾛ
+20420:ｱﾗｰﾑ履歴 発生順
+20421:ｱﾗｰﾑ履歴 頻度順
+20422:操作ﾛｸﾞ 発生順
+20423:操作ﾛｸﾞ 頻度順
+20424:ｴﾗｰﾛｸﾞ 発生順
+20425:ｴﾗｰﾛｸﾞ 頻度順
+20506:FALS executed
+20508:Cycle time overrun error
+20509:Program error
+20510:I/O setting error
+20511:I/O points overflow
+20512:Fatal inner board error
+20513:Duplication error
+20514:I/O bus error
+20515:Memory error
+20552:Special I/O unit setting error
+20553:CS1 CPU Bus unit setting error
+20554:Battery error
+20555:SYSMAC BUS error
+20556:Special I/O unit setting error
+20557:CS1 CPU Bus unit error
+20558:INNER board error
+20559:I/O verification error
+20560:PC system error
+20562:Basic I/O unit error
+20564:Interrupt task error
+20565:FAL executed
+20601:SFC error
+20602:FALS executed
+20603:Unit overflow
+20604:I/O setting error
+20605:I/O bus error
+20606:No END instruction
+20607:Memory error
+20650:DPL error
+20651:PC link error
+20652:Host link error
+20653:Remote I/O error
+20654:Cycle time too long
+20655:I/O verification error
+20656:Battery error
+20657:FAL executed
+21400:yyyy[JY]MM[JM]dd[JD] dddd
+21401:yy[JY]MM[JM]dd[JD] dddd
+21402:yyyy[JY]MM[JM]dd[JD] (dddd)
+21403:yy[JY]MM[JM]dd[JD] (dddd)
+21404:yyyy[JY]MM[JM]dd[JD]
+21405:yy[JY]MM[JM]dd[JD]
+21406:yyyy/MM/dd ddd
+21407:yy/MM/dd ddd
+21408:yyyy/MM/dd (ddd)
+21409:yy/MM/dd (ddd)
+21410:yyyy/MM/dd
+21411:yy/MM/dd
+21412:ddd MM/dd/yyyy
+21413:ddd MM/dd/yy
+21414:(ddd) MM/dd/yyyy
+21415:(ddd) MM/dd/yy
+21416:yyyy.MM.dd ddd
+21417:yy.MM.dd ddd
+21418:yyyy.MM.dd (ddd)
+21419:yy.MM.dd (ddd)
+21420:yyyy.MM.dd
+21421:yy.MM.dd
+21422:ddd MM.dd.yyyy
+21423:ddd MM.dd.yy
+21424:(ddd) MM.dd.yyyy
+21425:(ddd) MM.dd.yy
+21426:yyyy-MM-dd
+21427:MM/dd/yyyy
+21428:MM/dd/yy
+21429:DDD/MM/dd/yyyy
+21430:DDD/MM/dd/yy
+21431:DDD,MMMM dd,yyyy
+21432:MMMM dd,yyyy
+21433:DDD,MMM dd,yy
+21434:MMM dd,yy
+21435:dd/MM/yyyy
+21436:dd/MM/yy
+21437:DDD/dd/MM/yyyy
+21438:DDD/dd/MM/yy
+21439:DDD,dd MMMM,yyyy
+21440:dd MMMM,yyyy
+21441:DDD,dd MMM,yy
+21442:dd MMM,yy
+21443:dd.MM.yy
+21444:DDD.dd.MM.yy
+21445:tt hh[Jh]mm[Jm]ss[Js]
+21446:tt hh[Jh]mm[Jm]
+21447:HH[Jh]mm[Jm]ss[Js]
+21448:HH[Jh]mm[Jm]
+21449:tt hh:mm:ss
+21450:tt hh:mm
+21451:HH:mm:ss
+21452:HH:mm
+21453:hh:mm:ss TT
+21454:hh:mm TT
+21455:%s %s %s
+21456:%s %s
+21457:%s
+21600: %s %s  
+21601:%s %s
+21602:%s%s
+21603:High Alarm
+21604:Middle Alarm
+21605:Low Alarm
+21606:Event
+21607:Alarm H
+21608:Alarm M
+21609:Alarm L
+21610:Event
+21627:Select Restore File 
+21628:Alarm Restore File(*.adt)
+21629:Incorrect File
+21800:%s %s  
+22000:1
+22001:yyyy-mm-dd ddd
+22002:yy-mm-dd ddd
+22003:yyyy-mm-dd (ddd)
+22004:yy-mm-dd (ddd)
+22005:yyyy-mm-dd
+22006:yy-mm-dd
+22007:yyyy/mm/dd ddd
+22008:yy/mm/dd dddd
+22009:yyyy/mm/dd (dddd)
+22010:yy/mm/dd (dddd)
+22011:yyyy/mm/dd
+22012:yy/mm/dd
+22013:ddd mm/dd/yyyy
+22014:ddd mm/dd/yy
+22015:(ddd) mm/dd/yyyy
+22016:(ddd) mm/dd/yy
+22017:yyyy.mm.dd. dddd
+22018:yy.mm.dd. dddd
+22019:yyyy.mm.dd. (dddd)
+22020:yy.mm.dd. (dddd)
+22021:yyyy.mm.dd.
+22022:yy.mm.dd.
+22023:ddd mm.dd.yyyy
+22024:ddd mm.dd.yy
+22025:(ddd) mm.dd.yyyy
+22026:(ddd) mm.dd.yy
+22027:yyyy-mm-dd
+22028:yyyy-MM-dd DDD
+22029:yy-MM-dd DDD
+22030:yyyy-MM-dd (DDD)
+22031:yy-MM-dd (DDD)
+22032:yyyy-MM-dd 
+22033:yy-MM-dd 
+22034:yyyy/MM/dd DDDD
+22035:yy/MM/dd DDDD
+22036:yyyy/MM/dd (DDDD)
+22037:yy/MM/dd (DDDD)
+22038:yyyy/MM/dd 
+22039:yy/MM/dd 
+22040:DDD MM/dd/yyyy
+22041:DDD MM/dd/yy
+22042:(DDD) MM/dd/yyyy
+22043:(DDD) MM/dd/yy
+22044:yyyy.MM.dd. DDDD
+22045:yy.MM.dd. DDDD
+22046:yyyy.MM.dd. (DDDD)
+22047:yy.MM.dd. (DDDD)
+22048:yyyy.MM.dd. 
+22049:yy.MM.dd. 
+22050:DDD MM.dd.yyyy
+22051:DDD MM.dd.yy
+22052:(DDD) MM.dd.yyyy
+22053:(DDD) MM.dd.yy
+22054:yyyy-MM-dd
+22055:hh:mm:ss xxxx
+22056:hh:mm xxxx
+22057:hh:mm:ss
+22058:hh:mm
+22059:hh:mm:ss xxxx
+22060:hh:mm xxxx
+22061:hh:mm:ss
+22062:hh:mm
+22063:hh:mm:ss TT
+22064:hh:mm TT
+22065:HH:mm:ss
+22066:HH:mm
+22067:hh:mm:ss TT
+22068:hh:mm TT
+22069:HH:mm:ss
+22070:HH:mm
+23000:通信用共有ﾒﾓﾘの確保に失敗しました。
+ﾗﾝ以外のｱﾌﾟﾘｹｰｼｮﾝを終了し、ｼｽﾃﾑを再起動してください。
+23001:??
+23002:通信処理の初期化に失敗しました。
+ﾗﾝ以外のｱﾌﾟﾘｹｰｼｮﾝを終了し、ｼｽﾃﾑを再起動してください。
+23003:ﾎｽﾄﾌｧｲﾙの読み出しに失敗しました。
+ｻﾎﾟｰﾄﾂｰﾙでホスト登録を確認の上、再度ﾌﾟﾛｼﾞｪｸﾄﾃﾞｰﾀを転送してください。
+23004:ﾎｽﾄ情報の取得に失敗しました。
+ｻﾎﾟｰﾄﾂｰﾙで通信設定を確認の上、再度ﾌﾟﾛｼﾞｪｸﾄﾃﾞｰﾀを転送してください。
+23005:%sﾌｧｲﾙの読み出しに失敗しました。
+ｻﾎﾟｰﾄﾂｰﾙで通信設定を確認の上、再度ﾌﾟﾛｼﾞｪｸﾄﾃﾞｰﾀを転送してください。
+23006:通信接続解除時に異常が発生しました。
+ｼｽﾃﾑを再起動してください。
+23100:画面ﾃﾞｰﾀ、または、ｱﾗｰﾑ、ﾃﾞｰﾀﾛｸﾞ、
+ﾏｸﾛ中にPLCへの割付ｱﾄﾞﾚｽが正しく
+ないﾃﾞｰﾀがあります。ｻﾎﾟｰﾄﾂｰﾙでﾃﾞ
+ｰﾀの割付を修正してください。
+画面番号：%d
+割付ﾎｽﾄ：%s
+23101:CX-Serverから異常レスポンスが返されました。
+システムを再起動して下さい。
+異常コード：%x
+23200:ﾃﾞｰﾀ受信中に通信ｴﾗｰが発生しました。
+想定される原因は次の通りです。
+　・ﾉｲｽﾞによるﾃﾞｰﾀ化け
+　・ﾎｽﾄ側の通信ｺﾏﾝﾄﾞ不良
+　・ﾎﾟｰﾄが競合
+　・通信設定不一致
+　・割付ﾎｽﾄ：%s
+23201:ﾃﾞｰﾀ受信中にﾀｲﾑｱｳﾄｴﾗｰが発生しました。
+想定される原因は次の通りです。
+　・通信ｹｰﾌﾞﾙの接続不良
+　・ﾎｽﾄの通信ｻｰﾋﾞｽが停止
+　・ﾀｲﾑｱｳﾄ監視時間が短い
+　・ﾎﾟｰﾄが競合
+　・通信設定不一致
+　・割付ﾎｽﾄ：%s
+23202:ﾃﾞｰﾀ書込み中にﾀｲﾑｱｳﾄｴﾗｰが発生しました。
+想定される原因は次の通りです。
+　・通信ｹｰﾌﾞﾙの接続不良
+　・ﾎｽﾄの通信ｻｰﾋﾞｽが停止
+　・ﾀｲﾑｱｳﾄ監視時間が短い
+　・ﾎﾟｰﾄが競合
+　・通信設定不一致
+　・割付ﾎｽﾄ：%s
+23203:ﾃﾞｰﾀ読込み中にﾀｲﾑｱｳﾄｴﾗｰが発生しました。
+想定される原因を次の通りです。
+　・通信ｹｰﾌﾞﾙの接続不良
+　・ﾎｽﾄの通信ｻｰﾋﾞｽが停止
+　・ﾀｲﾑｱｳﾄ監視時間が短い
+　・ﾎﾟｰﾄが競合
+　・通信設定不一致
+　・割付ﾎｽﾄ：%s
+23204:ｺﾏﾝﾄﾞ送信中にﾀｲﾑｱｳﾄｴﾗｰが発生しました。
+想定される原因を次の通りです。
+　・通信ｹｰﾌﾞﾙの接続不良
+　・ﾎｽﾄの通信ｻｰﾋﾞｽが停止
+　・ﾀｲﾑｱｳﾄ監視時間が短い
+　・ﾎﾟｰﾄが競合
+　・通信設定不一致
+　・割付ﾎｽﾄ：%s
+23300:CX-Serverで必要なﾒﾓﾘが不足しています。
+ｼｽﾃﾑを再起動してください。
+異常ｺｰﾄﾞ：%x
+23301:CX-Serverに対して制限を越えたﾓﾆﾀを行いました。
+CX-Serverにｱｸｾｽしているｱﾌﾟﾘｹｰｼｮﾝを終了し
+ｼｽﾃﾑを再起動してください。
+異常ｺｰﾄﾞ：%x
+23302:CX-Serverに対して制限を越えた書込みを行いました。
+CX-Serverにｱｸｾｽしているｱﾌﾟﾘｹｰｼｮﾝを終了し
+ｼｽﾃﾑを再起動してください。
+異常ｺｰﾄﾞ：%x
+23303:CX-Serverに対して制限を越えた読込みを行いました。
+CX-Serverにｱｸｾｽしているｱﾌﾟﾘｹｰｼｮﾝを終了し
+ｼｽﾃﾑを再起動してください。
+異常ｺｰﾄﾞ：%x
+23304:CX-Serverに対して制限を越えたｺﾏﾝﾄﾞ送信を行いました。
+CX-Serverにｱｸｾｽしているｱﾌﾟﾘｹｰｼｮﾝを終了し
+ｼｽﾃﾑを再起動してください。
+異常ｺｰﾄﾞ：%x
+35001:Warning
+35002:Confirmation
+35010:None
+35011:Do you want to initialize project data?
+35012:Now formatting... 
+Do not turn off the power until
+format will be completed.
+35013:%08ld／%08ld completes
+35014:Failed to initialize project data.
+35020:Initializing project data is completed.
+35021:Do you want to initialize Expansion memory board?
+35022:Initializing Expansion memory board…
+35030:Initialization of Expansion memory board completed.
+35031:Do you want to initialize alarm/event history?
+35032:Initializing alarm/event history…
+35036:Do you want to save alarm/event history?
+35040:Initialization of alarm/event history completed.
+35041:Do you want to initialize data log?
+35046:Do you want to save Data Log?
+35050:Initialization of data log completed.
+35051:Do you want to initialize operation log?
+35052:Initializing operation log…
+35056:Do you want to save Operation Log?
+35060:Initialization of operation log completed.
+35061:Do you want to initialize error log?
+35062:Initialization of error log completed.
+35063:Initializing error log…
+35066:Do you want to save Error Log?
+35071:Do you want to initialize Internal 
+Holding Memory($HB/$HW)?
+35080:Initialization of Internal Holding 
+Memory($HB/$HW) completed.
+35140:Do you want to write settings?
+Do not turn off the power while writing.
+35141:Writing to the communication setting completed.
+To reflect the change, reset the PT.
+Do you want to reset it now?
+35142:Writing to the PT setting completed.
+35143:Writing to the project setting completed.
+35144:Do you want to change the password?
+Do not turn off the power while writing.
+35145:Old password is NOT correct.
+35146:Password input in the Confirmation does NOT match with the New Password.
+35147:
+Can not change the password of level
+35148:Password for level%d is changed.
+35149:Change Password.
+35150:No project data
+35151:No project data
+35152:Can not adjust contrast.
+35153:Could not start up.
+35154:Cannot get version information.
+35155:NS System Version %s for Windows %s
+35156:Cannot set IP Address 0.0.0.0.
+35157:Do you change System Language?
+Do not turn off the power until
+System Language change complete.
+
+35158:Changing System Language completed.
+
+35159:Japanese
+35160:Project Data Version %X.%02X
+35161:Failed to get USB Device List.
+USB device name cannot be displayed.
+35162:Write
+35163:Enable
+35164:Disable
+35165:Only English one byte characters can be used for a password.
+35166:Password level is not selected.
+35200:Writing to this memory is not possible.
+35201:Can not write in during operation.
+35202:Forced set/reset is not possible with this address type.
+35203:Can not connect to this PLC model.
+35204:Specified address is out of range.
+35205:Changing value is set as Disable
+so that the value cannot be changed.
+35206:Changing value is set as Disable
+so that the Mode cannot be changed.
+35210:DeviceMonitor
+35211:SwitchBox
+35219:Are you sure you want to change the mode of HOST?
+35221:Bit Monitor
+35222:Watch Monitor
+35271:Cannot use the Switch Box Function
+because no Host is registered.
+35272:Failed to read the Switch Box File for NS.
+35273:Are you sure you want to change the status of %02d bit?
+35281:  Allocation host:%s
+35282:  Allocation address:%s%05d
+35283:  MRES=%02X, SRES=%02X
+35290:Destination address is incorrect.
+Check the host information.
+35291:The address set at CH type selection is not correct.
+Check the address and input the correct address again.
+%s
+%s
+%s
+35292:Time-out error occurs while downloading 
+by the following case:
+- Disconnection of the connecting cable
+- Stopped host
+%s
+35293:The address set at CH type selection is not for writing.
+Check the address and input the correct address again.
+%s
+%s
+%s
+35294:Other peripheral tool is accessing. 
+Send commands again after access right is released.
+%s
+%s
+%s
+35295:Communication error detected while downloading 
+by the following case:
+- Corrupted data by noise
+- Transmit error by the host
+%s
+35296:Registered host information and communication 
+setting are not matching.
+Check the communication setting.
+35297:Can not cancel error by the following case:
+- Operation mode is not in program mode.
+- Cause of error at host side is not yet removed.
+35298:Set address is out of range. 
+Please set other address.
+35300:Show The Captured Data
+35301:No BMP files.
+35302:ouch the image
+35303:to enlarge it.
+35305:Touch the image
+35306:to delete the
+35307:file.
+35308:Do you want to delete the specified
+\\
+35309:Failed to delete the file.
+35310:yyyy/mm/dd
+35314:HH:mm:ss
+35315:No memory card found.
+35322:Cannot remove a fixed drive.
+35323:Are you sure to end NS Runtime
+to launch the Screen Transfer?
+35800:PT memory
+35801:Host:
+35802:Address:
+35803:Use Ring Buffer
+35804:No Ring Buffer
+35805:Enter an integer between %d and %d.
+35806:Set a different serial port for Serial A and B.
+35900:システムメニュー用ユーザー関数
+35901:プロコン画面用ユーザー関数
+35902:デバイスモニタ画面用ユーザー関数
+36000:Initialize
+36001:PT Settings
+36002:Project
+36003:Password
+36004:Comm.
+40014:Project Data Version %s
+40015:Disk Free Space %i MB
+40016:Disk Free Space %i KB
+40017:NS Runtime
+40018:Warning
+40019:Confirmation
+40020:Please install the Adobe(R) Reader.
+40021:This object cannot be operated.
+Because it has a higher authentication level 
+than the current level.
+40022:NS-Runtime Version %s
+40025:Memory Card Transfer
+40026:Please Insert your Memory Card.
+
+
+40027:The host address set is already being used.
+Change the host address

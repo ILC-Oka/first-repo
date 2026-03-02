@@ -1,0 +1,3 @@
+#!/bin/bash
+cat /r0/NSmodelInfo
+

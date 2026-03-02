@@ -1,0 +1,137 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GWin", "..\gwin\GWin.vcxproj", "{FE174933-C2C2-427A-A467-10D02AB84AD1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Genifa", "Genifa.vcxproj", "{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "fpiwin", "..\..\..\..\fpilib\fpiwin\project\vc17\fpiwin.vcxproj", "{13716695-C4C4-4D3B-BFD3-8E2D36502823}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Gpi", "..\..\..\..\gpi\GPIWIN\GPILIB\vc17\Gpi.vcxproj", "{76974EDF-CC30-47FD-B4BA-713CDBB889BF}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "rdlib", "..\..\..\..\rdlib\project\vc17\rdlib.vcxproj", "{CCF84E4F-E003-4776-8D61-487C8799F8CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug Layer|Win32 = Debug Layer|Win32
+		Debug Unicode Layer|Win32 = Debug Unicode Layer|Win32
+		Debug Unicode|Win32 = Debug Unicode|Win32
+		Debug_Unicode|Win32 = Debug_Unicode|Win32
+		Debug|Win32 = Debug|Win32
+		Release Layer|Win32 = Release Layer|Win32
+		Release Unicode Layer|Win32 = Release Unicode Layer|Win32
+		Release Unicode|Win32 = Release Unicode|Win32
+		Release_Unicode|Win32 = Release_Unicode|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Layer|Win32.ActiveCfg = Debug Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Layer|Win32.Build.0 = Debug Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Unicode Layer|Win32.ActiveCfg = Debug Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Unicode Layer|Win32.Build.0 = Debug Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Unicode|Win32.ActiveCfg = Debug Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug Unicode|Win32.Build.0 = Debug Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug_Unicode|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug_Unicode|Win32.Build.0 = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug|Win32.ActiveCfg = Debug Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Debug|Win32.Build.0 = Debug Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Layer|Win32.ActiveCfg = Release Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Layer|Win32.Build.0 = Release Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Unicode Layer|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Unicode Layer|Win32.Build.0 = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Unicode|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release Unicode|Win32.Build.0 = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release_Unicode|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release_Unicode|Win32.Build.0 = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{FE174933-C2C2-427A-A467-10D02AB84AD1}.Release|Win32.Build.0 = Release Unicode Layer|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Layer|Win32.ActiveCfg = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Layer|Win32.Build.0 = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Unicode Layer|Win32.ActiveCfg = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Unicode Layer|Win32.Build.0 = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Unicode|Win32.ActiveCfg = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug Unicode|Win32.Build.0 = Debug_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug_Unicode|Win32.ActiveCfg = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug_Unicode|Win32.Build.0 = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug|Win32.ActiveCfg = Debug|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Debug|Win32.Build.0 = Debug|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Layer|Win32.ActiveCfg = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Layer|Win32.Build.0 = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Unicode Layer|Win32.ActiveCfg = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Unicode Layer|Win32.Build.0 = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Unicode|Win32.ActiveCfg = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release Unicode|Win32.Build.0 = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release_Unicode|Win32.ActiveCfg = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release_Unicode|Win32.Build.0 = Release_Unicode|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release|Win32.ActiveCfg = Release|Win32
+		{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}.Release|Win32.Build.0 = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Layer|Win32.ActiveCfg = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Layer|Win32.Build.0 = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Unicode Layer|Win32.ActiveCfg = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Unicode Layer|Win32.Build.0 = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Unicode|Win32.ActiveCfg = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug Unicode|Win32.Build.0 = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug_Unicode|Win32.ActiveCfg = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug_Unicode|Win32.Build.0 = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug|Win32.ActiveCfg = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Debug|Win32.Build.0 = Debug|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Layer|Win32.ActiveCfg = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Layer|Win32.Build.0 = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Unicode Layer|Win32.ActiveCfg = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Unicode Layer|Win32.Build.0 = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Unicode|Win32.ActiveCfg = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release Unicode|Win32.Build.0 = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release_Unicode|Win32.ActiveCfg = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release_Unicode|Win32.Build.0 = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release|Win32.ActiveCfg = Release|Win32
+		{13716695-C4C4-4D3B-BFD3-8E2D36502823}.Release|Win32.Build.0 = Release|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Layer|Win32.ActiveCfg = Debug Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Layer|Win32.Build.0 = Debug Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode Layer|Win32.ActiveCfg = Debug Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode Layer|Win32.Build.0 = Debug Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode|Win32.ActiveCfg = Debug Unicode|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug Unicode|Win32.Build.0 = Debug Unicode|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug_Unicode|Win32.ActiveCfg = Debug|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug_Unicode|Win32.Build.0 = Debug|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug|Win32.ActiveCfg = Debug|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Debug|Win32.Build.0 = Debug|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Layer|Win32.ActiveCfg = Release Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Layer|Win32.Build.0 = Release Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode Layer|Win32.ActiveCfg = Release Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode Layer|Win32.Build.0 = Release Unicode Layer|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode|Win32.ActiveCfg = Release Unicode|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release Unicode|Win32.Build.0 = Release Unicode|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release_Unicode|Win32.ActiveCfg = Release|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release_Unicode|Win32.Build.0 = Release|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release|Win32.ActiveCfg = Release|Win32
+		{76974EDF-CC30-47FD-B4BA-713CDBB889BF}.Release|Win32.Build.0 = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Layer|Win32.ActiveCfg = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Layer|Win32.Build.0 = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Unicode Layer|Win32.ActiveCfg = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Unicode Layer|Win32.Build.0 = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Unicode|Win32.ActiveCfg = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug Unicode|Win32.Build.0 = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug_Unicode|Win32.ActiveCfg = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug_Unicode|Win32.Build.0 = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug|Win32.ActiveCfg = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Debug|Win32.Build.0 = Debug|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Layer|Win32.ActiveCfg = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Layer|Win32.Build.0 = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Unicode Layer|Win32.ActiveCfg = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Unicode Layer|Win32.Build.0 = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Unicode|Win32.ActiveCfg = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release Unicode|Win32.Build.0 = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release_Unicode|Win32.ActiveCfg = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release_Unicode|Win32.Build.0 = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release|Win32.ActiveCfg = Release|Win32
+		{CCF84E4F-E003-4776-8D61-487C8799F8CB}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5059837C-2756-4310-83EC-05E8E0E0A5D0}
+	EndGlobalSection
+EndGlobal

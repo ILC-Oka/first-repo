@@ -1,0 +1,33 @@
+/** @file
+	@brief マクロ用・0101送信要求コマンドクラス・宣言部
+*/
+#ifndef __CMACRO_0101REQUEST_H__
+#define __CMACRO_0101REQUEST_H__ 
+
+#include "nsconst.h"
+#include "CFinsRequest.h"
+
+/** @class
+	@brief マクロ用・0101送信要求コマンドクラス・宣言部
+*/
+class CMacro0101Request : public CFinsRequest {
+public:
+	CMacro0101Request();
+	CMacro0101Request(CNSPort *_port);
+	/// ホスト情報の設定
+	virtual void setHostInfo(PLCConfig& _plc){
+		_plc.setFrameSize(MAX_DATA_NUM);
+		CFinsRequest::setHostInfo(_plc);
+	}
+	/// 優先処理対象アドレスとそれ以外のアドレスのセット
+	virtual bool setOptimizedData(CBinBuff* priorInf, CBinBuff* nomalInf, CBinBuff* dwordInf);
+	/// アドレス情報のセット
+	virtual bool setData(const BYTE* _data, int len, AddressDataType& regData);
+	/// コマンド送受信の実行
+	virtual bool call();
+	/// コマンドクリア
+	virtual void clear();
+	virtual ~CMacro0101Request(){}
+private:
+};
+#endif //__CMACRO_0101REQUEST_H__

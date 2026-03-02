@@ -1,0 +1,5 @@
+#!/bin/bash
+printf "%c%c" $1 $2>/r0/valu
+/fr0/fgw/tp_writeFram /r0/valu 7e700 2
+rm /r0/valu
+

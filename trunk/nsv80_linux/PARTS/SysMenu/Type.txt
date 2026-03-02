@@ -1,0 +1,1 @@
+short GetComParam( short *nTimeOut, short *nRetry, short *nRecover );

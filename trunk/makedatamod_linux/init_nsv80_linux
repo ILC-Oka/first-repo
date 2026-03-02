@@ -1,0 +1,5 @@
+#!/bin/sh
+cd ..
+killall cproc_linux_local
+makedatamod_linux/Debug-local/makedatamod_linux
+cproc_linux/Debug-local/cproc_linux_local >/dev/null 2>&1 &

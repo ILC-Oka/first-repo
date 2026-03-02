@@ -1,0 +1,88 @@
+
+GClassCBMP(  GWindow00004 )
+	GDefCBMsg_GWindow00004(GWindow00004, GM_CB_ONRELEASE, GBUTTON00001, GWindow00004_GButton00001OnRelease )
+	GDefCBMsg_GWindow00004(GWindow00004, GM_CB_ONRELEASE, GBUTTON00003, GWindow00004_GButton00003OnRelease )
+	GDefCBMsg_GWindow00004(GWindow00004, GM_CB_ONRELEASE, GBUTTON00004, GWindow00004_GButton00004OnRelease )
+GEndClassCBMP()
+
+static const GFocusInformation pGStaticText00000FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GFocusInformation pGButton00001FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GFocusInformation pGPicture00002FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GFocusInformation pGButton00003FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GFocusInformation pGButton00004FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GFocusInformation pGSLine00005FocusInformation =
+{
+	0,
+	NULL
+};
+static const GFocusInformation pGSLine00006FocusInformation =
+{
+	0,
+	NULL
+};
+
+static const GDesign pGPicture00002Design[1] = {
+	{{ FILL_BACK_COLOR , 7, 7} , ID_IMAGE00194}
+};
+
+static const GButtonProperty pGButtonpProperty[3] =
+{
+
+	{{{GBUTTON, GBUTTON00001, 155, 70, 120, 36, GW_STYLE_CAPTION | GW_STYLE_VISIBLE | GW_STYLE_ENABLE, (GFocusInformation*)&pGButton00001FocusInformation, ID_PLANE1}}, ID_STRING00097,{0, 15, 15, GCAPTION_POS_CENTER, GCAPTION_POS_CENTER, 0, 0, 0, 0}, ID_FONT00000, ID_BORDER00002,{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001}, GBTN_ACT_MOMENTARY, GBTN_DISP_RECT, GFOCUS_EFFECT_NON,{GCSCROLL_SCROLL_DISABLE, GCSCROLL_ONE_SCROLL, 0, 100, 1, GCSCROLL_START_NOW},{GCBLINK_BLINK_DISABLE, GCBLINK_CHANGE_VISIBLE_STRING, 15}} ,
+	{{{GBUTTON, GBUTTON00003, 0, 0, 430, 26, GW_STYLE_CAPTION | GW_STYLE_VISIBLE | GW_STYLE_ENABLE, (GFocusInformation*)&pGButton00003FocusInformation, ID_PLANE1}}, ID_STRING00192A,{15, 15, 15, GCAPTION_POS_LEFT, GCAPTION_POS_CENTER, 10, 0, 0, 0}, ID_FONT00000, ID_BORDER00193,{{FILL_BACK_COLOR, 1, 1}, ID_IMAGE00001},{{FILL_BACK_COLOR, 1, 1}, ID_IMAGE00001},{{FILL_BACK_COLOR, 1, 1}, ID_IMAGE00001},{{FILL_BACK_COLOR, 1, 1}, ID_IMAGE00001}, GBTN_ACT_MOMENTARY, GBTN_DISP_RECT, GFOCUS_EFFECT_NON,{GCSCROLL_SCROLL_DISABLE, GCSCROLL_ONE_SCROLL, 0, 100, 1, GCSCROLL_START_NOW},{GCBLINK_BLINK_DISABLE, GCBLINK_CHANGE_VISIBLE_STRING, 15}} ,
+	{{{GBUTTON, GBUTTON00004, 402, 0, 26, 26, GW_STYLE_CAPTION | GW_STYLE_VISIBLE | GW_STYLE_ENABLE, (GFocusInformation*)&pGButton00004FocusInformation, ID_PLANE1}}, 0,{0, 15, 15, GCAPTION_POS_LEFT, GCAPTION_POS_CENTER, 0, 0, 0, 0}, ID_FONT00000, ID_BORDER00193,{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001},{{FILL_BACK_COLOR, 7, 7}, ID_IMAGE00001}, GBTN_ACT_MOMENTARY, GBTN_DISP_RECT, GFOCUS_EFFECT_NON,{GCSCROLL_SCROLL_DISABLE, GCSCROLL_ONE_SCROLL, 0, 100, 1, GCSCROLL_START_NOW},{GCBLINK_BLINK_DISABLE, GCBLINK_CHANGE_VISIBLE_STRING, 15}}
+};
+static const GPictureProperty pGPicturepProperty[1] =
+{
+
+	{{{GPICTURE, GPICTURE00002, 10, 35, 50, 50, GW_STYLE_CAPTION | GW_STYLE_VISIBLE | GW_STYLE_GPIC_IMAGE_POS_LEFT | GW_STYLE_GPIC_IMAGE_POS_TOP, (GFocusInformation*)&pGPicture00002FocusInformation, ID_PLANE1}}, 0,{0, 15, 15, GCAPTION_POS_CENTER, GCAPTION_POS_CENTER, 0, 0, 0, 0}, ID_FONT00000, 0, GPCTR_DISP_IMAGE, 1, (GDesign*)pGPicture00002Design,{GCSCROLL_SCROLL_DISABLE, GCSCROLL_ONE_SCROLL, 0, 100, 1, GCSCROLL_START_NOW},{GCBLINK_BLINK_DISABLE, GCBLINK_CHANGE_VISIBLE_STRING, 15}}
+};
+static const GSLineProperty pGSLinepProperty[2] =
+{
+
+	{{{GSLINE, GSLINE00005, 402, 0, 26, 26, GW_STYLE_VISIBLE, (GFocusInformation*)&pGSLine00005FocusInformation, ID_PLANE1}, 0, 1, 0},{402, 0, 427, 25}} ,
+	{{{GSLINE, GSLINE00006, 402, 0, 26, 26, GW_STYLE_VISIBLE, (GFocusInformation*)&pGSLine00006FocusInformation, ID_PLANE1}, 0, 1, 0},{402, 25, 427, 0}}
+};
+static const GStaticTextProperty pGStaticTextpProperty[1] =
+{
+
+	{{{GSTATICTEXT, GSTATICTEXT00000, 75, 35, 336, 20, GW_STYLE_CAPTION | GW_STYLE_VISIBLE, (GFocusInformation*)&pGStaticText00000FocusInformation, ID_PLANE1}}, ID_STRING00167,{0, 15, 15, GCAPTION_POS_LEFT, GCAPTION_POS_CENTER, 0, 0, 0, 0}, ID_FONT00000, 0, FILL_BACK_COLOR, 7, 1, 0, 0, 0,{GCSCROLL_SCROLL_DISABLE, GCSCROLL_ONE_SCROLL, 0, 100, 1, GCSCROLL_START_NOW},{GCBLINK_BLINK_DISABLE, GCBLINK_CHANGE_VISIBLE_STRING, 0}}
+};
+
+static const GBaseWindowProperty *pProperty[8] =
+{
+	(const GBaseWindowProperty*) NULL,
+	(const GBaseWindowProperty*) &pGStaticTextpProperty[0],
+	(const GBaseWindowProperty*) &pGButtonpProperty[0],
+	(const GBaseWindowProperty*) &pGPicturepProperty[0],
+	(const GBaseWindowProperty*) &pGButtonpProperty[1],
+	(const GBaseWindowProperty*) &pGButtonpProperty[2],
+	(const GBaseWindowProperty*) &pGSLinepProperty[0],
+	(const GBaseWindowProperty*) &pGSLinepProperty[1]
+};
+

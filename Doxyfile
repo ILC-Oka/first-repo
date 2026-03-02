@@ -1,0 +1,50 @@
+# Doxyfile for OMRON NS Apps
+
+# Project related configuration
+PROJECT_NAME           = "NS Apps Data Persistence"
+PROJECT_NUMBER         = "1.0"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Japanese
+
+# Input configuration
+INPUT                  = apps libs trunk
+RECURSIVE              = YES
+EXCLUDE_PATTERNS       = */Debug_TI/* */obj/* */build/*
+IMAGE_PATH             = 
+
+# Build configuration
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+
+# Source browsing
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# Graphviz / Dot configuration
+HAVE_DOT               = YES
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+GROUP_GRAPHS           = YES
+UML_LOOK               = NO
+TEMPLATE_RELATIONS     = NO
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GRAPHICAL_HIERARCHY    = YES
+DIRECTORY_GRAPH        = YES
+DOT_IMAGE_FORMAT       = png
+INTERACTIVE_SVG        = YES
+
+# HTML output
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+HTML_TIMESTAMP         = YES
+
+# Latex output (disable for speed)
+GENERATE_LATEX         = NO

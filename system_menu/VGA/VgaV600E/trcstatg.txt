@@ -1,0 +1,7 @@
+Data Trace - Idle
+Data Trace - Reading...
+Data Trace - Sampling
+Data Trace - Triggered
+Data Trace - Complete
+Data Trace - Off line
+Data Trace - End

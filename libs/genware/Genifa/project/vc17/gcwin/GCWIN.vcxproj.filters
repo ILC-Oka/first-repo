@@ -1,0 +1,588 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{c0e0a182-d435-4517-9b45-4a04a18e7158}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\GCWin">
+      <UniqueIdentifier>{f2a90670-d07e-4c71-b725-60d6bfbbb243}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GCControl">
+      <UniqueIdentifier>{5c49b9a4-9f4d-4297-b8e9-4b74f813438d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GCShape">
+      <UniqueIdentifier>{9c12f1f4-a8bc-4252-970e-a4ed756e2139}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GEffect">
+      <UniqueIdentifier>{03e35af2-8b84-4342-b8ad-4d638fa7738f}</UniqueIdentifier>
+      <Extensions>cxx</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Util">
+      <UniqueIdentifier>{1df6f9e0-2869-45e6-becd-6e753c1c3608}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{61660441-e715-4e05-9b05-2aeb75a911a0}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\source\util\VersionInfo.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCBaseWindow.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcdatabase.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcdbchgmgr.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCFrame.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcframeanimation.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcframeanimationframe.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcframeanimationpanel.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcframeanimationscreen.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCPanel.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCScreen.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCSVFrame.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCWDC.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCWindow.cxx">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcwin\gcwingpimsupport.cpp">
+      <Filter>Source Files\GCWin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCBasicControl.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCButton.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\GCCacheText.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCCheckBox.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCControl.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\gcgrid.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCLabel.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCList.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\gcnumbmp.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCPicture.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCProgressBar.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCRadioButton.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCScrollBar.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\gcscrollbarex.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\gcstatictext.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCControl\GCTextBox.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gccontrol\gctextboxex.cxx">
+      <Filter>Source Files\GCControl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCLineShape.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSArc.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCShape.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSLine.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSLines.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSOval.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSPie.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSPoly.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCShape\GCSRect.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gcshape\gcsrrect.cxx">
+      <Filter>Source Files\GCShape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffect.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectalpha.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectalphagradation.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectblendmask.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectchange.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectcolormode.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectdrawingmode.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectedgeshade.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectfocusshade.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectmove.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectresize.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectrotate.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectslant.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectstretch.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffecttextalpha.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffecttextshade.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffecttransparentcolor.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectviewchange.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gceffect\gceffectvisible.cxx">
+      <Filter>Source Files\GEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\Util\GBDList.c">
+      <Filter>Source Files\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCBaseWindowList.cxx">
+      <Filter>Source Files\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\Util\GCBlink.c">
+      <Filter>Source Files\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GCWin\GCStringList.cxx">
+      <Filter>Source Files\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\util\gdirtyrect.c">
+      <Filter>Source Files\Util</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\include\bzrcoif.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\drawfunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gbdlist.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gbutton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCBaseWindow.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCBaseWindowList.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCBasicControl.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCBlink.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCButton.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCCheckBox.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCControl.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcdatabase.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcdbchgmgr.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffect.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectalpha.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectalphagradation.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectblendmask.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectcolormode.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectdrawingmode.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectedgeshade.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectfocusshade.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectmove.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectrotate.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectslant.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectstretch.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffecttextalpha.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffecttextshade.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffecttransparentcolor.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectviewchange.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gceffectvisible.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCFrame.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcframeanimation.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcframeanimationpanel.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcframeanimationscreen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcgrid.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcheckbox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCLabel.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCLineShape.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCList.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcontrol.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCPanel.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCPicture.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCProgressBar.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCRadioButton.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSArc.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCScreen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCScrollBar.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcscrollbarex.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCShape.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSLine.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSLines.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSOval.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSPie.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSPoly.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSRect.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcsrrect.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gcstatictext.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCStringList.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCSVFrame.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCTextBox.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gctextboxex.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCWDC.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\INCLUDE\GCWindow.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gdirtyrect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectalpha.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectalphagradation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectblendmask.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectcolormode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectdrawingmode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectedgeshade.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectfocusshade.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectmove.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectrotate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectslant.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectstretch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffecttextalpha.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffecttextshade.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffecttransparentcolor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectviewchange.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\geffectvisible.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\genifa.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gevent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gframe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gframeanimation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gframeanimationpanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gframeanimationscreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\glabel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\glineshape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\glist.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gobject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gpanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gpicture.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gprivate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gprogressbar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gradiobutton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsarc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gscreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gscrollbar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gscrollbarex.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gshape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gslines.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsoval.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gspie.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gspoly.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsrect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsrrect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gstringlist.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gsvframe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gtchar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gtextbox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gutility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gwdb.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gwdc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gwin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\gwindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\ovalparam.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\rle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

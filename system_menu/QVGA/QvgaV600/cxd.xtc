@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cxdconfig editlabel="2" currenthostkey="1">
+	<errorcheckconfig>
+		<checkinvalidsymbol check="false">
+		</checkinvalidsymbol>
+		<checkemptysymbol check="false">
+		</checkemptysymbol>
+		<checkscreenexist check="false">
+		</checkscreenexist>
+		<checkfileexist check="false">
+		</checkfileexist>
+		<checkpartsplacedontouchpoint check="false">
+		</checkpartsplacedontouchpoint>
+		<checkpartsprotrudefromform check="false">
+		</checkpartsprotrudefromform>
+		<checkpartsprotrudefromframe check="false">
+		</checkpartsprotrudefromframe>
+	</errorcheckconfig>
+	<categorylist>
+		<item id="3901">
+		</item>
+		<item id="3902">
+		</item>
+		<item id="3903">
+		</item>
+		<item id="3904">
+		</item>
+		<item id="3905">
+		</item>
+		<item id="3906">
+		</item>
+		<item id="3907">
+		</item>
+		<item id="3908">
+		</item>
+		<item id="3909">
+		</item>
+		<item id="3910">
+		</item>
+		<item id="3911">
+		</item>
+		<item id="3912">
+		</item>
+		<item id="3913">
+		</item>
+		<item id="3914">
+		</item>
+		<item id="3915">
+		</item>
+		<item id="3916">
+		</item>
+		<item id="3917">
+		</item>
+		<item id="3918">
+		</item>
+		<item id="3920">
+		</item>
+		<item id="3921">
+		</item>
+		<item id="3922">
+		</item>
+		<item id="3925">
+		</item>
+		<item id="3926">
+		</item>
+		<item id="3927">
+		</item>
+		<item id="3928">
+		</item>
+		<item id="3930">
+		</item>
+		<item id="3931">
+		</item>
+		<item id="3932">
+		</item>
+		<item id="3933">
+		</item>
+		<item id="3934">
+		</item>
+		<item id="3935">
+		</item>
+		<item id="3936">
+		</item>
+		<item id="3942">
+		</item>
+		<item id="3946">
+		</item>
+		<item id="3947">
+		</item>
+		<item id="3948">
+		</item>
+		<item id="3949">
+		</item>
+		<item id="3950">
+		</item>
+		<item id="3951">
+		</item>
+		<item id="3952">
+		</item>
+		<item id="3953">
+		</item>
+		<item id="3954">
+		</item>
+		<item id="3955">
+		</item>
+		<item id="3956">
+		</item>
+		<item id="3957">
+		</item>
+		<item id="3958">
+		</item>
+		<item id="3959">
+		</item>
+		<item id="3960">
+		</item>
+		<item id="3961">
+		</item>
+		<item id="3962">
+		</item>
+		<item id="3963">
+		</item>
+		<item id="3964">
+		</item>
+		<item id="3965">
+		</item>
+		<item id="3966">
+		</item>
+		<item id="3967">
+		</item>
+		<item id="3968">
+		</item>
+		<item id="3969">
+		</item>
+		<item id="3970">
+		</item>
+		<item id="3971">
+		</item>
+		<item id="3972">
+		</item>
+		<item id="3973">
+		</item>
+		<item id="3974">
+		</item>
+		<item id="3975">
+		</item>
+		<item id="3976">
+		</item>
+		<item id="3977">
+		</item>
+		<item id="3978">
+		</item>
+		<item id="3979">
+		</item>
+		<item id="3980">
+		</item>
+		<item id="3981">
+		</item>
+		<item id="3982">
+		</item>
+		<item id="3983">
+		</item>
+		<item id="3984">
+		</item>
+		<item id="3985">
+		</item>
+	</categorylist>
+	<useasdefault>
+		<defaultform width="640" height="480" backgroundcolor="silver">
+		</defaultform>
+	</useasdefault>
+	<toolversion major="3" minor="7" runningchange="5">
+	</toolversion>
+</cxdconfig>

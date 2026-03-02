@@ -1,0 +1,296 @@
+;Microware Hawk Project File (do not remove or modify this line)
+[ProjInit]
+ConfigSetExtMode=2
+ProjSetConfigFlags=0x04010940
+
+[State]
+SysSetCwd='J:\apt_sh4\PARTS\SysMenu'
+SrchSetFlags=0x0410600a
+SrchSetAgainFlags=0x00006002,0
+SrchSetAgainFlags=0x06100003,1
+SrchSetAttrElements=
+SrchSetAgainAttrElements=
+FileSortMode=0x0
+_StateHistory=FILELIST,'J:\Apt_SH4\COMMONV3\include\ProtUserFuncRun.h','J:\Apt_SH4\PARTS\SysMenu\NSJ_Func.cpp','J:\Apt_SH4\PARTS\SysMenu\PrjConfig.cpp','J:\Apt_SH4\IPSS\ipssrunV3\Vsmemmsg.cpp','J:\APT_SH4\PARTS\SysMenu\resource.h','J:\APT_SH4\PARTS\SysMenu\CommFunc.cpp','J:\APT_SH4\PARTS\SysMenu\ComuConf.cpp','J:\APT_SH4\RUNV3\Run\MAIN.cpp','J:\APT_SH4\PARTS\SysMenu\SystMenu.cpp'
+_StateHistory=SEARCH,'lret','cWk','cData','CheckMiProtocol','SMN_COMU_ALNK','CheckPrVersion','GetNSJ','getNSJ','PrjCfg','PNLDisconnectCM'
+_StateHistory=REPLACE,'nPort','bCode = ',';','wAddr','bBit','','SboxInfo','SBT_END','RANDOM','nDNo'
+_StateHistory=XMACRO,'_os_create'
+_StateHistory=XSYMBOL,'SMN_PTACT_WRITE','SMN_PASS_LVL2SEL','SMN_HRDCHK_TOUCH','SetSampleDisp','if','ChgIP_Num2Str','ChgCsvDat','SetIniData','VLA_EvntRead','IDS_MSB_CONFIRM'
+_StateHistory=EDITFILE,'J:\Apt_SH4\CommonV3\include\StructDevMon.h','J:\Apt_SH4\CommonV3\include\ProtUserFuncRun.h','J:\Apt_SH4\CommonV3\INCLUDE\ProtUserFuncRun.h','J:\APT_SH4\GS\Genifa.pjt','J:\Apt_SH4\COMMONV3\include\Apt_CommRun.h','J:\Apt_SH4\COMMONV3\include\ProtUserFuncRun.h','J:\APT_SH4\WINEMUV3\WinEmuAll.pjt','J:\Apt_SH4\COMMONV3\include\ProtUserFuncRun.h','J:\APT_SH4\WINEMUV3\WinEmuAPI.pjt','J:\APT_SH4\PARTS\SysMenu\TagComp.cpp'
+_StateHistory=DIRECTORY,'J:\Apt_SH4\Parts\SysMenu','J:\Apt_SH4\IPSS\IpssS','J:\Apt_SH4\Fins\VlaExV3','J:\Apt_SH4\Fins\include\Fgw','J:\Apt_SH4\Fins\VlaExV3-2','J:\Apt_SH4\FinsS\Release\SH4\include','J:\Apt_SH4\CommonV3\include','J:\Apt_SH4\IPSS\Ipssrun2','J:\Apt_SH4\IPSS\ipssrunV3','J:\Apt_SH4\WinemuV3'
+_StateHistory=FFIND,'default.des','scf.des'
+_StateHistory=FGREP,'2003.10','AD_VIDEOCH','SetVideoFrame','SZ_VERSIONINFO','NSJ_execPrg','AD_VERSIONINFO','NSJ','CheckMiProtocol','GetNSJ','PNLDisconnectCM'
+_StateHistory=GREPSCOPE,'*.*','*.h','*.cpp','*.h;*.c;*.cpp'
+_StateHistory=DOSHISTORY,'dir'
+_StateHistory=PRNHEADER,'%f;;%d'
+_StateHistory=PRNFOOTER,';%p;'
+_StateHistory=FUNCTIONFILTER,'','BR_'
+_StateHistory=FFINDDIR,'C:\MWOS'
+_StateHistory=FGREPDIR,'J:\Apt_SH4\WinemuV3','J:\Apt_SH4\\','J:\Apt_SH4\CommonV3\include','J:\Apt_SH4\CommonV3\INCLUDE','J:\Apt_SH4\Parts\SysMenu','J:\Apt_SH4\Fins\VlaExV3-2','J:\Apt_SH4\IPSS\ipssrunV3','J:\Apt_SH4\COMMONV3\include','J:\Apt_SH4\PARTS\SysMenu','J:\Apt_SH4'
+_StateHistory=DOCUMENTVISIT,'103         31          J:\APT_SH4\PARTS\SysMenu\SystMenu.cpp','25          33          J:\APT_SH4\PARTS\SysMenu\resource.h','114         50          J:\APT_SH4\PARTS\SysMenu\SystMenu.cpp','17          39          J:\APT_SH4\PARTS\SysMenu\resource.h','683         41          J:\APT_SH4\RUNV3\Run\MAIN.cpp','1114        50          J:\APT_SH4\PARTS\SysMenu\SystMenu.cpp','23          39          J:\APT_SH4\PARTS\SysMenu\resource.h','1910        30          J:\APT_SH4\PARTS\SysMenu\ComuConf.cpp','17          39          J:\APT_SH4\PARTS\SysMenu\resource.h','560         21          J:\APT_SH4\PARTS\SysMenu\CommFunc.cpp'
+_StateDocumentVisit=10
+
+[Editor]
+FilterProjDeleteList 
+FilterProjAdd='Source Files','*.c;*.cs;*.cpp;*.cxx;*.hxx;*.prg;*.pas;*.asm;*.bas;*.sc;*.jav*;*.htm*;*.shtm*',-1
+FilterProjAdd='Header Files','*.h;*.hpp;*.inc',-1
+FilterProjAdd='Resources','*.rc;*.bmp;*.ico;*.cur;*.dlg',-1
+FilterProjAdd='Other Files','*.*',-1
+_RestoreSysFlags=0x43097fca, 0xfffffffc, 0
+VCSProject=''
+VCSProjectPath=''
+VCSProjectLocalPath=''
+ScrapSetCount=1
+ClipboardEnableSepStr=1
+ClipboardSetSepStr='\r\n',0
+ClipboardEnableTermStr=1
+ClipboardSetTermStr='\r\n',0
+
+[Compiler]
+TagSetCmd='${HOME}${WTAGS} -oc -d -t"${TAGFILE}.tag" -p"${TAGFILE}.ptg"',0x8000060
+BrowseSetFile='J:\APT_SH4\PARTS\SysMenu\SysMenu.ptg'
+TagSetFile='J:\APT_SH4\PARTS\SysMenu\SysMenu.tag'
+CompilerAddCmdEx='$_cw_proj_hash_$','put -n -T@%Q -M@%Q %b%e',1207959616,'put -n -T@%Q -M@%Q -l %b%e',134217792,'get -y %b%e',134217792,'',0,'get -y -l %b%e',134217792,'',0,'vcs -y -l %b%e',134217792,'vcs -y -u %b%e',134217792,'_MicrowareErrorInfo','','','proj.err','%x'
+CompilerAddResponse='$_cw_proj_hash_$',
+CompilerNewExt=.htm
+CompilerNewExt=.mak
+CompilerNewExt=.pas
+CompilerNewExt=.d
+CompilerNewExt=.a
+CompilerNewExt=.des
+CompilerNewExt=.cc
+CompilerNewExt=.ini
+CompilerNewExt=.bat
+CompilerNewExt=.cs
+CompilerNewExt=.html
+CompilerNewExt=.txt
+CompilerNewExt=.cmd
+CompilerNewExt=.java
+
+[VersionControl:PVCS]
+VCSSetCmd=VCS_CHECKIN_ID,'put -n -T@%Q -M@%Q %b%e',0x8000040
+VCSSetCmd=VCS_CHECKINLOCK_ID,'put -n -T@%Q -M@%Q -l %b%e',0x8000040
+VCSSetCmd=VCS_CHECKOUT_ID,'get -y %b%e',0x8000040
+VCSSetCmd=VCS_CHECKOUTLOCK_ID,'get -y -l %b%e',0x8000040
+VCSSetCmd=VCS_CHECKLOCK_ID,'vcs -y -l %b%e',0x8000040
+VCSSetCmd=VCS_CHECKUNLOCK_ID,'vcs -y -u %b%e',0x8000040
+VCSSetCmd=VCS_CHECKLABEL_ID,'vcs -y -v"${VCSLABEL}" %b%e',0x8000040
+VCSSetCmd=VCS_CHECKLOG_ID,'vlog %b%e',0x8000040
+VCSSetCmd=VCS_CHECKPROP_ID,'vlog -b %b%e',0x8000040
+VCSSetCmd=VCS_CHECKDIFF_ID,'vdiff -r %b%e',0x8000040
+VCSSetCmd=VCS_CHECKMENU_ID,'pvcsvmwn',0x8000000
+VCSSetCmd=VCS_ADD_ID,'vcs -i -t@%Q %b%e',0x8000040
+VCSSetCmd=VCS_REMOVE_ID,'del /f %b%{??v|___}e',0x8000040
+
+[Files]
+.\DmonMonitor.cpp
+..\..\WINEMUV3\RCDLLH.H
+.\SbxSub.cpp
+.\SbxString.cpp
+.\SbxMain.cpp
+..\..\FINSS\Release\SH4\include\FgwVersion.h
+..\..\FINSS\Release\SH4\include\FgwGenericType.h
+..\..\FINSS\Release\SH4\include\FgwConfig.h
+..\..\FINSS\Release\SH4\include\FgwGenlib.h
+.\clk_attached.cpp
+..\..\COMMONV3\include\ProtFinsMes.h
+.\FinsMes.cpp
+..\..\COMMONV3\include\ProtUserDefRun.h
+.\UserDef.cpp
+.\PrcnMain.cpp
+..\..\WINEMUV3\apthwchk.h
+..\..\COMMONV3\include\StructDevMon.h
+.\DmonMain.cpp
+.\FinsComu.cpp
+.\Fins3225.cpp
+..\..\COMMONV3\include\PnlTrend.h
+..\..\COMMONV3\include\PnlDlog.h
+..\..\COMMONV3\include\PnlAlarm.h
+.\LogErrDsp.cpp
+.\LogOpeDsp.cpp
+..\..\COMMONV3\include\ComuConf.h
+.\FinsTest.cpp
+.\CStrCom.cpp
+..\..\COMMONV3\include\StructUserDef.h
+.\PrcnComm.cpp
+.\DmonComm.cpp
+.\PrcnFunc.cpp
+.\DmonFunc.cpp
+.\LogData.cpp
+..\..\COMMONV3\include\StructUserFunc.h
+.\ComuConf.cpp
+.\resource.h
+..\..\COMMONV3\include\Apt_CommRun.h
+..\..\COMMONV3\include\ProtUserFuncRun.h
+..\..\COMMONV3\include\ipssrun.h
+..\..\COMMONV3\include\VLA_WIN.H
+..\..\COMMONV3\include\GRAPHICS.H
+..\..\COMMONV3\include\GSERVICE.H
+..\..\COMMONV3\include\PNLFILE.H
+..\..\COMMONV3\include\genifa.h
+..\..\COMMONV3\include\Pnlcomm.h
+..\..\COMMONV3\include\RUN.H
+..\..\WINEMUV3\TCHAR.H
+..\..\WINEMUV3\WCHAR.H
+..\..\WINEMUV3\WINNLS.H
+..\..\WINEMUV3\WINUSER.H
+..\..\WINEMUV3\WINGDI.H
+..\..\WINEMUV3\WINERROR.H
+..\..\WINEMUV3\WINBASE.H
+..\..\WINEMUV3\WINNT.H
+..\..\WINEMUV3\WINDEF.H
+..\..\WINEMUV3\windows.h
+.\CommFunc.cpp
+.\UserFunc.cpp
+.\SystMenu.cpp
+.\PTConfig.cpp
+.\PrjConfig.cpp
+.\Hw_Check.cpp
+.\DataInit.cpp
+.\AlterPsw.cpp
+.\mvComuConf.cpp
+..\..\COMMONV3\include\run_global.h
+..\..\COMMONV3\include\run_window.h
+..\..\COMMONV3\include\run_dll.h
+.\HosttableWrite.cpp
+..\..\COMMONV3\include\nsbs.h
+..\..\COMMONV3\include\nsbs_trace.h
+C:\MWOS\SRC\DEFS\stdio.h
+C:\MWOS\SRC\DEFS\ansi_c.h
+C:\MWOS\SRC\DEFS\stdarg.h
+..\..\COMMONV3\include\nsbs_alloc.h
+C:\MWOS\SRC\DEFS\assert.h
+C:\MWOS\SRC\DEFS\time.h
+C:\MWOS\OS9000\SRC\DEFS\types.h
+C:\MWOS\SRC\DEFS\signal.h
+C:\MWOS\SRC\DEFS\MAUI\maui.h
+C:\MWOS\SRC\DEFS\MAUI\maui_com.h
+C:\MWOS\SRC\DEFS\errno.h
+C:\MWOS\SRC\DEFS\MAUI\maui_mem.h
+C:\MWOS\SRC\DEFS\stddef.h
+C:\MWOS\OS9000\SRC\DEFS\const.h
+C:\MWOS\SRC\DEFS\MAUI\maui_cdb.h
+C:\MWOS\SRC\DEFS\MAUI\maui_gfx.h
+C:\MWOS\SRC\DEFS\limits.h
+C:\MWOS\SRC\DEFS\MAUI\maui_blt.h
+C:\MWOS\SRC\DEFS\MAUI\maui_txt.h
+C:\MWOS\SRC\DEFS\MAUI\maui_drw.h
+C:\MWOS\SRC\DEFS\MAUI\maui_anm.h
+C:\MWOS\SRC\DEFS\MAUI\maui_msg.h
+C:\MWOS\OS9000\SRC\DEFS\process.h
+C:\MWOS\OS9000\SRC\DEFS\module.h
+C:\MWOS\OS9000\SRC\DEFS\moddir.h
+C:\MWOS\OS9000\SRC\DEFS\regs.h
+C:\MWOS\OS9000\SH4\DEFS\regsh.h
+C:\MWOS\OS9000\SH3\DEFS\regsh.h
+C:\MWOS\OS9000\SH4\DEFS\regsh4.h
+C:\MWOS\OS9000\SRC\DEFS\alloc.h
+C:\MWOS\SRC\DEFS\MAUI\maui_inp.h
+C:\MWOS\SRC\DEFS\MAUI\maui_win.h
+C:\MWOS\SRC\DEFS\stdlib.h
+C:\MWOS\SRC\DEFS\string.h
+C:\MWOS\SRC\DEFS\setjmp.h
+C:\MWOS\SRC\DEFS\INET\socket.h
+C:\MWOS\SRC\DEFS\INET\in.h
+..\..\COMMONV3\include\SbSwExclusion.h
+C:\MWOS\OS9000\SRC\DEFS\semaphore.h
+..\..\COMMONV3\include\AptComDef.h
+..\..\COMMONV3\include\LancRst.h
+.\VideoCapture.cpp
+..\..\WINEMUV3\winemu.h
+..\..\COMMONV3\include\Video_API.h
+..\..\COMMONV3\include\CFfuncs.h
+.\IpTable.cpp
+.\NSJ_Func.cpp
+.\SelectHost.cpp
+..\..\COMMONV3\include\LGraph.h
+.\mltComuConf.cpp
+..\..\EXT_TXT\Include\extfont.h
+..\..\COMMONV3\include\NSConst.h
+.\SettingHost.cpp
+..\..\COMMONV3\include\WinToOs9.h
+..\..\COMMONV3\include\SetTime.h
+.\TagCheckIF.cpp
+..\..\FINS\VlaExV3-2\TagCheck.h
+.\TagCompResult.cpp
+..\..\TagList\TagListDataMod.h
+..\..\TagList\TagListCommon.h
+..\..\COMMONV3\include\host.h
+.\ComuConfUtil.cpp
+.\GetComSetting.cpp
+..\..\COMMONV3\include\ScreenSaver.h
+..\..\COMMONV3\include\TouchControl.h
+..\..\COMMONV3\include\MultiVendor.h
+..\..\COMMONV3\include\apt2api.h
+..\..\COMMONV3\include\ConfigData.h
+C:\MWOS\OS9000\SRC\DEFS\modes.h
+C:\MWOS\OS9000\SRC\DEFS\io.h
+C:\MWOS\OS9000\SRC\DEFS\lock.h
+..\..\COMMONV3\include\DevDataTrance.h
+..\..\COMMONV3\include\nshwinfo.h
+..\..\COMMONV3\include\t_buzzer.h
+..\..\COMMONV3\include\lcddisp.h
+..\..\COMMONV3\include\ExtProg.h
+C:\MWOS\OS9000\SRC\DEFS\dir.h
+C:\MWOS\SRC\DEFS\UNIX\stat.h
+..\..\COMMONV3\include\Video_API_l.h
+..\..\FINSS\Release\SH4\include\FINSGW.H
+C:\MWOS\OS9000\SRC\DEFS\events.h
+..\..\FINSS\Release\SH4\include\FINSHEAD.H
+..\..\FINSS\Release\SH4\include\FINS.H
+C:\MWOS\OS9000\SRC\DEFS\sg_codes.h
+C:\MWOS\OS9000\SRC\DEFS\srvcb.h
+C:\MWOS\OS9000\SRC\DEFS\fork.h
+C:\MWOS\OS9000\SRC\DEFS\rbf.h
+C:\MWOS\OS9000\SRC\DEFS\pmodes.h
+C:\MWOS\OS9000\SRC\DEFS\dexec.h
+C:\MWOS\OS9000\SRC\DEFS\settrap.h
+C:\MWOS\OS9000\SRC\DEFS\threads.h
+..\..\COMMONV3\include\tableinifunc.h
+..\..\COMMONV3\include\Comp_Fread.h
+..\..\COMMONV3\include\devview.h
+..\..\COMMONV3\include\NS_Launch.h
+..\..\COMMONV3\include\CodeUtility.h
+C:\MWOS\SRC\DEFS\ctype.h
+..\..\COMMONV3\include\structopelog.h
+..\..\COMMONV3\include\TagUtl.h
+..\..\TagList\TagListUse.h
+..\..\COMMONV3\include\StructPrcnComm.h
+..\..\COMMONV3\include\ISAbus.h
+C:\MWOS\OS9000\SRC\DEFS\scf.h
+C:\MWOS\SRC\DEFS\cglob.h
+.\DmonMain.h
+..\..\TagList\TagListRead.h
+..\..\COMMONV3\include\TagCheckCommon.h
+.\getTypeLEDBKL.c
+.\getTypeLEDBKL.h
+
+[Tools]
+ToolDeleteList 
+ToolAddCmd='$_custom_tool_$_1','API Database Editor',1342177312,'cwtedit.exe'
+ToolAddCmd='$_custom_tool_$_2','Paint',1342177312,'pbrush.exe'
+
+[Project]
+ConfigSetUserMakefile=''
+ConfigSetUserMakefileParser=''
+ConfigSetUserMakefileTimeStamp=0
+ConfigSetUserMakefileAutoSync=0
+ConfigSetLinkDBFilename='C:\MWOS\DOS\BIN\mwhawk.ldb'
+ConfigSetMarkDBFilename='C:\MWOS\DOS\BIN\mwhawk.mrk'
+ConfigSetSymbolDBFilename='J:\APT_SH4\PARTS\SysMenu\SysMenu.sbl'
+EditSetPath='J:\APT_SH4\RUNV3\Run\Release\;J:\CipIniEdit\;J:\APT_SH4\TrendProc\Release\;J:\Apt_SH4\Cproc\Release\;J:\APT_SH4\Cproc\protocol\;J:\APT_SH4\Cproc\service\;J:\APT_SH4\Cproc\common\;J:\APT_SH4\Cproc\device\;C:\MWOS\PROJECTS\APT_SH4\TrendProc\Release\;C:\MWOS\LED\Driver'
+
+[VersionControl:SourceSafe]
+VCSSetCmd=VCS_CHECKIN_ID,'ss UPDATE -I- -C@"%Q" -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKINLOCK_ID,'ss UPDATE -I- -C@"%Q" -K -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKOUT_ID,'ss GET -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKOUTLOCK_ID,'ss CHECKOUT -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKLOCK_ID,'ss CHECKOUT -I- -G- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKUNLOCK_ID,'ss UNCHECKOUT -I- -G- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKLABEL_ID,'ss LABEL -I- -L"${VCSLABEL}" -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKLOG_ID,'ss HISTORY -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKPROP_ID,'ss PROPERTIES -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKDIFF_ID,'ss DIFF -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_CHECKMENU_ID,'ssexp',0x8000000
+VCSSetCmd=VCS_ADD_ID,'ss ADD -I- -Y${USER} "%r%e"',0x8000040
+VCSSetCmd=VCS_REMOVE_ID,'ss DELETE -I- -Y${USER} "%r%e"',0x8000040

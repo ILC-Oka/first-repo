@@ -1,0 +1,22 @@
+使用しない
+NT Link 1:1
+NT Link 1:N
+三菱ﾌﾟﾛｺﾝﾎﾟｰﾄ
+ﾊﾞｰｺｰﾄﾞﾘｰﾀﾞ
+温度調節器
+メモリリンク
+上位リンク
+モデム
+
+Siemens
+三菱計算機ﾘﾝｸ
+三菱計算機ﾘﾝｸ
+温度調節器
+Modbus(Memobus)RTU
+XtraDrive
+Allen-Bradley DF1
+Allen-Bradley DF1
+Allen-Bradley DF1
+MC ﾌﾟﾛﾄｺﾙ
+FA-M3ﾊﾟｿｺﾝﾘﾝｸ
+

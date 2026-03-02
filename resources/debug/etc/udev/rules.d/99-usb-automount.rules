@@ -1,0 +1,2 @@
+ACTION=="add", KERNEL=="sd[a-z]1", SUBSYSTEM=="block", RUN+="/usr/local/bin/usb-mount.sh"
+ACTION=="remove", KERNEL=="sd[a-z]1", SUBSYSTEM=="block", RUN+="/usr/local/bin/usb-unmount.sh %k"

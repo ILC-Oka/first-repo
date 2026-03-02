@@ -1,0 +1,1 @@
+**** OMRON APT EXTERNAL PROGRAM CHECK LIST *****progid=9999*numlang=2*progname0=RUN*progname1=RUN*execType=3*execAction=1****PARAM END****echo 0 >-/r0/aptextchkresult

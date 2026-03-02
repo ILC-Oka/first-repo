@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541" moduleId="org.eclipse.cdt.core.settings" name="Debug_PDT_VGA">
+				<externalSettings>
+					<externalSetting>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="includePath" name="/cproc_linux"/>
+						<entry flags="RESOLVED" kind="libraryFile" name="cproc_linux" srcPrefixMapping="" srcRootPath=""/>
+					</externalSetting>
+				</externalSettings>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="PDT_VGA" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.GmakeErrorParser;org.eclipse.cdt.core.CWDLocator;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GASErrorParser;org.eclipse.cdt.core.GLDErrorParser" id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541" name="Debug_PDT_VGA" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.dockerdpath=,org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=" parent="cdt.managedbuild.config.gnu.cross.exe.debug" postannouncebuildStep="" postbuildStep="" preannouncebuildStep="" prebuildStep="echo ${workspace_loc}">
+					<folderInfo id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541." name="/" resourcePath="">
+						<toolChain errorParsers="" id="cdt.managedbuild.toolchain.gnu.cross.exe.debug.1704799729" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.exe.debug">
+							<option id="cdt.managedbuild.option.gnu.cross.prefix.1142649519" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix" value="arm-poky-linux-gnueabi-" valueType="string"/>
+							<option id="cdt.managedbuild.option.gnu.cross.path.85095940" name="Path" superClass="cdt.managedbuild.option.gnu.cross.path" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux" valueType="string"/>
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="cdt.managedbuild.targetPlatform.gnu.cross.1021791125" isAbstract="false" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+							<builder buildPath="${workspace_loc:/CommonLib}/Debug" errorParsers="org.eclipse.cdt.core.GmakeErrorParser;org.eclipse.cdt.core.CWDLocator" id="cdt.managedbuild.builder.gnu.cross.1728894665" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" stopOnErr="false" superClass="cdt.managedbuild.builder.gnu.cross"/>
+							<tool command="g++" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GCCErrorParser" id="cdt.managedbuild.tool.gnu.cross.c.compiler.913072073" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler">
+								<option defaultValue="gnu.c.optimization.level.none" id="gnu.c.compiler.option.optimization.level.1654844844" name="Optimization level" superClass="gnu.c.compiler.option.optimization.level" useByScannerDiscovery="false" valueType="enumerated"/>
+								<option id="gnu.c.compiler.option.debugging.level.1872222261" name="Debug level" superClass="gnu.c.compiler.option.debugging.level" useByScannerDiscovery="false" value="gnu.c.debugging.level.max" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1608998001" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/glib-2.0"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/lib/glib-2.0/include"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/Genifa}/include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/rdlib}/include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib}/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/winemu}/WINEMUV3&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/nsv80_linux}/COMMONV3/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Main&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/DevMon&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen/GUIState/DTCtrl&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen/GUIState/Protocol&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen_XGA&quot;"/>
+								</option>
+								<option id="gnu.c.compiler.option.misc.other.799636275" name="Other flags" superClass="gnu.c.compiler.option.misc.other" useByScannerDiscovery="false" value="-c -fmessage-length=0 -march=armv7-a -mfpu=neon  -mfloat-abi=softfp -mfloat-abi=hard -Wnarrowing" valueType="string"/>
+								<option id="gnu.c.compiler.option.warnings.allwarn.969647741" name="All warnings (-Wall)" superClass="gnu.c.compiler.option.warnings.allwarn" useByScannerDiscovery="false" value="false" valueType="boolean"/>
+								<option id="gnu.c.compiler.option.dialect.std.1948418056" name="Language standard" superClass="gnu.c.compiler.option.dialect.std" useByScannerDiscovery="true" value="gnu.c.compiler.dialect.default" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.preprocessor.def.symbols.330611929" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="LDEVMON_NO=4"/>
+									<listOptionValue builtIn="false" value="NB_V1"/>
+									<listOptionValue builtIn="false" value="_LINUX"/>
+									<listOptionValue builtIn="false" value="UNICODE"/>
+									<listOptionValue builtIn="false" value="_UNICODE"/>
+								</option>
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.444149169" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+							</tool>
+							<tool command="g++" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GCCErrorParser" id="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1287203154" name="Cross G++ Compiler" superClass="cdt.managedbuild.tool.gnu.cross.cpp.compiler">
+								<option id="gnu.cpp.compiler.option.optimization.level.615616548" name="Optimization level" superClass="gnu.cpp.compiler.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+								<option id="gnu.cpp.compiler.option.debugging.level.1686110960" name="Debug level" superClass="gnu.cpp.compiler.option.debugging.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.debugging.level.max" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.preprocessor.def.298143997" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="LDEVMON_NO=4"/>
+									<listOptionValue builtIn="false" value="_LINUX"/>
+									<listOptionValue builtIn="false" value="USER=asdusr"/>
+									<listOptionValue builtIn="false" value="TAGLIST_DEBUG"/>
+									<listOptionValue builtIn="false" value="_DEBUG"/>
+									<listOptionValue builtIn="false" value="PANEL_VER3"/>
+									<listOptionValue builtIn="false" value="SH_4"/>
+									<listOptionValue builtIn="false" value="UNICODE"/>
+									<listOptionValue builtIn="false" value="_UNICODE"/>
+									<listOptionValue builtIn="false" value="FINS_COMM"/>
+									<listOptionValue builtIn="false" value="NO_RCVWAIT"/>
+									<listOptionValue builtIn="false" value="NB_V1"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.1900110628" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/c++/13.3.0"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/ell"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/c++/13.3.0/arm-poky-linux-gnueabi"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/glib-2.0"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/lib/glib-2.0/include"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/Genifa}/include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/rdlib}/include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib}/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/winemu}/WINEMUV3&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/nsv80_linux}/COMMONV3/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Main&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/DevMon&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen/GUIState/DTCtrl&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen/GUIState/Protocol&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}}/source/Gen_XGA&quot;"/>
+								</option>
+								<option id="gnu.cpp.compiler.option.other.other.986268759" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" useByScannerDiscovery="false" value="-c -fmessage-length=0 -std=c++11 -march=armv7ve -marm -mfpu=neon  -mfloat-abi=hard -mcpu=cortex-a7 -Wno-narrowing -Wall -Wextra -fpermissive -save-temps=obj" valueType="string"/>
+								<option id="gnu.cpp.compiler.option.warnings.allwarn.1172136134" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" useByScannerDiscovery="false" value="true" valueType="boolean"/>
+								<option id="gnu.cpp.compiler.option.warnings.nowarn.434702999" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" useByScannerDiscovery="false" value="true" valueType="boolean"/>
+								<option id="gnu.cpp.compiler.option.dialect.std.88379494" name="Language standard" superClass="gnu.cpp.compiler.option.dialect.std" useByScannerDiscovery="true" value="gnu.cpp.compiler.dialect.default" valueType="enumerated"/>
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.2003063255" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.linker.1312459629" name="Cross GCC Linker" superClass="cdt.managedbuild.tool.gnu.cross.c.linker"/>
+							<tool command="g++" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GLDErrorParser" id="cdt.managedbuild.tool.gnu.cross.cpp.linker.1184834863" name="Cross G++ Linker" superClass="cdt.managedbuild.tool.gnu.cross.cpp.linker">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.libs.1470908049" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs" valueType="libs">
+									<listOptionValue builtIn="false" value="X11"/>
+									<listOptionValue builtIn="false" value="Imlib2"/>
+									<listOptionValue builtIn="false" value="Xi"/>
+									<listOptionValue builtIn="false" value="Xrender"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="rt"/>
+									<listOptionValue builtIn="false" value="gdk_pixbuf-2.0"/>
+									<listOptionValue builtIn="false" value="m"/>
+									<listOptionValue builtIn="false" value="gobject-2.0"/>
+									<listOptionValue builtIn="false" value="gmodule-2.0"/>
+									<listOptionValue builtIn="false" value="EmAccessShmem"/>
+									<listOptionValue builtIn="false" value="FgwApp"/>
+									<listOptionValue builtIn="false" value="EmAccessCS1Inner"/>
+									<listOptionValue builtIn="false" value="EmAccessFile"/>
+									<listOptionValue builtIn="false" value="EmAccessFINS"/>
+									<listOptionValue builtIn="false" value="EmAccessNoEvent"/>
+									<listOptionValue builtIn="false" value="EmAccessSRAM"/>
+									<listOptionValue builtIn="false" value="FgwScm"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.paths.1704941610" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="libPaths">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/FgwLinux/Release/libARM&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/FCIPCore/ARM/lib&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/nsv3api/Debug_TI&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.userobjs.1626305498" name="Other objects" superClass="gnu.cpp.link.option.userobjs" useByScannerDiscovery="false" valueType="userObjs">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/Genifa/Debug_TI/libGenifa.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/gpilinux/Debug_TI/libgpilinux.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/fpilinux/Debug_TI/libfpilinux.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/rdlib/Debug_TI/librdlib.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/EXTFONT_V7/Debug_TI/libEXTFONT_V7.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/winemu/Debug_TI/libwinemu.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib/Debug_TI/libcommonLib.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VLA_msg/Debug_TI/libVLA_msg.a}&quot;"/>
+								</option>
+								<option id="gnu.cpp.link.option.flags.1150359731" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="--sysroot=/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi -Wl,-dynamic-linker,/lib/ld-linux-armhf.so.3" valueType="string"/>
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.linker.input.157005109" superClass="cdt.managedbuild.tool.gnu.cpp.linker.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+								<outputType id="cdt.managedbuild.tool.gnu.cpp.linker.output.2090278885" outputPrefix="" superClass="cdt.managedbuild.tool.gnu.cpp.linker.output"/>
+							</tool>
+							<tool command="ar" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="" id="cdt.managedbuild.tool.gnu.cross.archiver.1403069378" name="Cross GCC Archiver" superClass="cdt.managedbuild.tool.gnu.cross.archiver"/>
+							<tool command="as" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.tool.gnu.cross.assembler.534919542" name="Cross GCC Assembler" superClass="cdt.managedbuild.tool.gnu.cross.assembler">
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.801994243" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<folderInfo id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.1154140794" name="/" resourcePath="source/Gen_SVGA">
+						<toolChain id="cdt.managedbuild.toolchain.gnu.cross.exe.debug.983833045" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.exe.debug" unusedChildren="">
+							<option id="cdt.managedbuild.option.gnu.cross.prefix.1142649519.1637571248" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix.1142649519"/>
+							<option id="cdt.managedbuild.option.gnu.cross.path.85095940.405683564" name="Path" superClass="cdt.managedbuild.option.gnu.cross.path.85095940"/>
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.GNU_ELF" id="cdt.managedbuild.targetPlatform.gnu.cross" isAbstract="false" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.compiler.1022395663" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler.913072073">
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.519075321" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.compiler.368625513" name="Cross G++ Compiler" superClass="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1287203154">
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1235537363" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.linker.933598259" name="Cross GCC Linker" superClass="cdt.managedbuild.tool.gnu.cross.c.linker.1312459629"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.linker.57029181" name="Cross G++ Linker" superClass="cdt.managedbuild.tool.gnu.cross.cpp.linker.1184834863"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.archiver.914767600" name="Cross GCC Archiver" superClass="cdt.managedbuild.tool.gnu.cross.archiver.1403069378"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.assembler.107232959" name="Cross GCC Assembler" superClass="cdt.managedbuild.tool.gnu.cross.assembler.534919542">
+								<option defaultValue="gnu.asm.debugging.level.default" id="gnu.asm.option.debugging.level.455780287" name="Debug level" superClass="gnu.asm.option.debugging.level" valueType="enumerated"/>
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.1053595924" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<folderInfo id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.1981063263" name="/" resourcePath="source/DevMon">
+						<toolChain id="cdt.managedbuild.toolchain.gnu.cross.exe.debug.1623547746" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.exe.debug" unusedChildren="">
+							<option id="cdt.managedbuild.option.gnu.cross.prefix.1142649519.1294014551" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix.1142649519"/>
+							<option id="cdt.managedbuild.option.gnu.cross.path.85095940.567576912" name="Path" superClass="cdt.managedbuild.option.gnu.cross.path.85095940"/>
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.GNU_ELF" id="cdt.managedbuild.targetPlatform.gnu.cross" isAbstract="false" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.compiler.359401598" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler.913072073">
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.622396596" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.compiler.2138372468" name="Cross G++ Compiler" superClass="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1287203154">
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1629457946" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.linker.1052299041" name="Cross GCC Linker" superClass="cdt.managedbuild.tool.gnu.cross.c.linker.1312459629"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.linker.116704164" name="Cross G++ Linker" superClass="cdt.managedbuild.tool.gnu.cross.cpp.linker.1184834863"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.archiver.1827896093" name="Cross GCC Archiver" superClass="cdt.managedbuild.tool.gnu.cross.archiver.1403069378"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.assembler.995298046" name="Cross GCC Assembler" superClass="cdt.managedbuild.tool.gnu.cross.assembler.534919542">
+								<option defaultValue="gnu.asm.debugging.level.default" id="gnu.asm.option.debugging.level.955422270" name="Debug level" superClass="gnu.asm.option.debugging.level" valueType="enumerated"/>
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.257386654" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<folderInfo id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.917684743" name="/" resourcePath="source/Gen_XGA">
+						<toolChain id="cdt.managedbuild.toolchain.gnu.cross.exe.debug.1779464358" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.exe.debug" unusedChildren="">
+							<option id="cdt.managedbuild.option.gnu.cross.prefix.1142649519.198036341" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix.1142649519"/>
+							<option id="cdt.managedbuild.option.gnu.cross.path.85095940.1878685153" name="Path" superClass="cdt.managedbuild.option.gnu.cross.path.85095940"/>
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.GNU_ELF" id="cdt.managedbuild.targetPlatform.gnu.cross" isAbstract="false" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.compiler.1602017865" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler.913072073">
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.497034970" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1264530573" name="Cross G++ Compiler" superClass="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1287203154">
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1470124524" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.linker.1719507412" name="Cross GCC Linker" superClass="cdt.managedbuild.tool.gnu.cross.c.linker.1312459629"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.cpp.linker.1011270835" name="Cross G++ Linker" superClass="cdt.managedbuild.tool.gnu.cross.cpp.linker.1184834863"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.archiver.647926650" name="Cross GCC Archiver" superClass="cdt.managedbuild.tool.gnu.cross.archiver.1403069378"/>
+							<tool id="cdt.managedbuild.tool.gnu.cross.assembler.193133706" name="Cross GCC Assembler" superClass="cdt.managedbuild.tool.gnu.cross.assembler.534919542">
+								<option defaultValue="gnu.asm.debugging.level.default" id="gnu.asm.option.debugging.level.1975370841" name="Debug level" superClass="gnu.asm.option.debugging.level" valueType="enumerated"/>
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.1715081824" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="source/Main/DevMonCommon.c|source/DevMon|source/DevMon/FinsMes.cpp|source/DevMon/FinsComu.cpp|source/DevMon/Fins3225.cpp|source/Gen_XGA|source/Gen_SVGA" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.544317342">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.544317342" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings>
+					<externalSetting>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="includePath" name="/cproc_linux"/>
+						<entry flags="RESOLVED" kind="libraryFile" name="cproc_linux" srcPrefixMapping="" srcRootPath=""/>
+					</externalSetting>
+				</externalSettings>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.GmakeErrorParser;org.eclipse.cdt.core.CWDLocator;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GASErrorParser;org.eclipse.cdt.core.GLDErrorParser" id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.544317342" name="Release" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=" parent="cdt.managedbuild.config.gnu.cross.exe.debug" postannouncebuildStep="" postbuildStep="" preannouncebuildStep="" prebuildStep="echo ${workspace_loc}">
+					<folderInfo id="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.544317342." name="/" resourcePath="">
+						<toolChain errorParsers="" id="cdt.managedbuild.toolchain.gnu.cross.exe.debug.1685000033" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.exe.debug">
+							<option id="cdt.managedbuild.option.gnu.cross.prefix.1595040645" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix" value="arm-poky-linux-gnueabi-" valueType="string"/>
+							<option id="cdt.managedbuild.option.gnu.cross.path.2105260362" name="Path" superClass="cdt.managedbuild.option.gnu.cross.path" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux" valueType="string"/>
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="cdt.managedbuild.targetPlatform.gnu.cross.849074002" isAbstract="false" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+							<builder buildPath="${workspace_loc:/CommonLib}/Debug" errorParsers="org.eclipse.cdt.core.GmakeErrorParser;org.eclipse.cdt.core.CWDLocator" id="cdt.managedbuild.builder.gnu.cross.1037922684" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" stopOnErr="false" superClass="cdt.managedbuild.builder.gnu.cross"/>
+							<tool command="gcc" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GCCErrorParser" id="cdt.managedbuild.tool.gnu.cross.c.compiler.1398733293" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler">
+								<option defaultValue="gnu.c.optimization.level.none" id="gnu.c.compiler.option.optimization.level.563460408" name="Optimization level" superClass="gnu.c.compiler.option.optimization.level" useByScannerDiscovery="false" value="gnu.c.optimization.level.more" valueType="enumerated"/>
+								<option id="gnu.c.compiler.option.debugging.level.2129463046" name="Debug level" superClass="gnu.c.compiler.option.debugging.level" useByScannerDiscovery="false" value="gnu.c.debugging.level.none" valueType="enumerated"/>
+								<option id="gnu.c.compiler.option.include.paths.731928354" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false"/>
+								<option id="gnu.c.compiler.option.misc.other.897167925" name="Other flags" superClass="gnu.c.compiler.option.misc.other" useByScannerDiscovery="false" value="-c -fmessage-length=0 -march=armv7-a -mfpu=neon  -mfloat-abi=softfp -mfloat-abi=hard -Wnarrowing" valueType="string"/>
+								<option id="gnu.c.compiler.option.warnings.allwarn.779490504" name="All warnings (-Wall)" superClass="gnu.c.compiler.option.warnings.allwarn" useByScannerDiscovery="false" value="false" valueType="boolean"/>
+								<option id="gnu.c.compiler.option.dialect.std.1847560951" name="Language standard" superClass="gnu.c.compiler.option.dialect.std" useByScannerDiscovery="true" value="gnu.c.compiler.dialect.default" valueType="enumerated"/>
+								<option id="gnu.c.compiler.option.preprocessor.def.symbols.581010544" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols" useByScannerDiscovery="false"/>
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.792448395" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+							</tool>
+							<tool command="g++" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GCCErrorParser" id="cdt.managedbuild.tool.gnu.cross.cpp.compiler.1217505427" name="Cross G++ Compiler" superClass="cdt.managedbuild.tool.gnu.cross.cpp.compiler">
+								<option id="gnu.cpp.compiler.option.optimization.level.943592723" name="Optimization level" superClass="gnu.cpp.compiler.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.optimize" valueType="enumerated"/>
+								<option id="gnu.cpp.compiler.option.debugging.level.8001347" name="Debug level" superClass="gnu.cpp.compiler.option.debugging.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.debugging.level.none" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.preprocessor.def.1572131112" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="_LINUX"/>
+									<listOptionValue builtIn="false" value="USER=asdusr"/>
+									<listOptionValue builtIn="false" value="PANEL_VER3"/>
+									<listOptionValue builtIn="false" value="SH_4"/>
+									<listOptionValue builtIn="false" value="UNICODE"/>
+									<listOptionValue builtIn="false" value="_UNICODE"/>
+									<listOptionValue builtIn="false" value="FINS_COMM"/>
+									<listOptionValue builtIn="false" value="NO_RCVWAIT"/>
+									<listOptionValue builtIn="false" value="NB_V1"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.72717932" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/c++/13.3.0"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/ell"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/c++/13.3.0/arm-poky-linux-gnueabi"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/include/glib-2.0"/>
+									<listOptionValue builtIn="false" value="/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi/usr/lib/glib-2.0/include"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/local/XSGX/include"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/PARTS/SysMenu}&quot;"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/include/c++/6.2.1/arm-linux-gnueabihf"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/include/c++/6.2.1"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/include"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/cproc_linux/common}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/COMMONV3/include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/PARTS/includeV3}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/winemu/WINEMUV3}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib/Include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib/Include/Fgw}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VLA_msg/FINS/VlaExV3-2}&quot;"/>
+								</option>
+								<option id="gnu.cpp.compiler.option.other.other.809858386" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" useByScannerDiscovery="false" value="-c -fmessage-length=0 -std=c++11 -march=armv7ve -marm -mfpu=neon  -mfloat-abi=hard -mcpu=cortex-a7 -Wno-narrowing -Wall -Wextra -fpermissive -save-temps=obj" valueType="string"/>
+								<option id="gnu.cpp.compiler.option.warnings.allwarn.38432644" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" useByScannerDiscovery="false" value="true" valueType="boolean"/>
+								<option id="gnu.cpp.compiler.option.warnings.nowarn.164758924" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" useByScannerDiscovery="false" value="true" valueType="boolean"/>
+								<option id="gnu.cpp.compiler.option.dialect.std.545106304" name="Language standard" superClass="gnu.cpp.compiler.option.dialect.std" useByScannerDiscovery="true" value="gnu.cpp.compiler.dialect.default" valueType="enumerated"/>
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1287749605" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cross.c.linker.1189273963" name="Cross GCC Linker" superClass="cdt.managedbuild.tool.gnu.cross.c.linker"/>
+							<tool command="g++" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GLDErrorParser" id="cdt.managedbuild.tool.gnu.cross.cpp.linker.187508571" name="Cross G++ Linker" superClass="cdt.managedbuild.tool.gnu.cross.cpp.linker">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.libs.2100295506" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs" valueType="libs">
+									<listOptionValue builtIn="false" value="X11"/>
+									<listOptionValue builtIn="false" value="Imlib2"/>
+									<listOptionValue builtIn="false" value="Xi"/>
+									<listOptionValue builtIn="false" value="Xrender"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="rt"/>
+									<listOptionValue builtIn="false" value="gdk_pixbuf-2.0"/>
+									<listOptionValue builtIn="false" value="m"/>
+									<listOptionValue builtIn="false" value="gobject-2.0"/>
+									<listOptionValue builtIn="false" value="gmodule-2.0"/>
+									<listOptionValue builtIn="false" value="nsv3api"/>
+									<listOptionValue builtIn="false" value="EmAccessShmem"/>
+									<listOptionValue builtIn="false" value="FgwApp"/>
+									<listOptionValue builtIn="false" value="EmAccessCS1Inner"/>
+									<listOptionValue builtIn="false" value="EmAccessFile"/>
+									<listOptionValue builtIn="false" value="EmAccessFINS"/>
+									<listOptionValue builtIn="false" value="EmAccessNoEvent"/>
+									<listOptionValue builtIn="false" value="EmAccessSRAM"/>
+									<listOptionValue builtIn="false" value="FgwScm"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.paths.489669944" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="libPaths">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/FgwLinux/Release/libARM&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/FCIPCore/ARM/lib&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../libs/nsv3api/Release&quot;"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/lib/FinsGW"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/local/XSGX/lib"/>
+									<listOptionValue builtIn="false" value="/home/${USER}/processor-sdk-linux-image-am335x-evm/filesystem/tisdk-rootfs-image-am335x-evm/usr/lib"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.userobjs.1484409885" name="Other objects" superClass="gnu.cpp.link.option.userobjs" useByScannerDiscovery="false" valueType="userObjs">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/AlarmRun/Release/libAlarmRun.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/TrendRun/Release/libTrendRun.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/OpelogRun/Release/libOpelogRun.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DatMod/Release/libDatMod.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/NexTSRun/Release/libNexTSRun.a}&quot;"/>
+									<listOptionValue builtIn="false" value="${ProjDirPath}/../EXTFONT_V7/Release/libEXTFONT_V7.a"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/ipss2/Release/libipss2.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VLA_msg/Release/libVLA_msg.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/winemu/Release/libwinemu.a}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/commonLib/Release/libcommonLib.a}&quot;"/>
+								</option>
+								<option id="gnu.cpp.link.option.flags.1844448607" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="--sysroot=/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/cortexa7t2hf-neon-poky-linux-gnueabi -Wl,-dynamic-linker,/lib/ld-linux-armhf.so.3" valueType="string"/>
+								<inputType id="cdt.managedbuild.tool.gnu.cpp.linker.input.1910230836" superClass="cdt.managedbuild.tool.gnu.cpp.linker.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+								<outputType id="cdt.managedbuild.tool.gnu.cpp.linker.output.1788262954" outputPrefix="" superClass="cdt.managedbuild.tool.gnu.cpp.linker.output"/>
+							</tool>
+							<tool command="ar" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="" id="cdt.managedbuild.tool.gnu.cross.archiver.1504529021" name="Cross GCC Archiver" superClass="cdt.managedbuild.tool.gnu.cross.archiver"/>
+							<tool command="as" commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} ${INPUTS}" errorParsers="org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.tool.gnu.cross.assembler.1956911693" name="Cross GCC Assembler" superClass="cdt.managedbuild.tool.gnu.cross.assembler">
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.2133907860" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="PLC_DataTrace.cdt.managedbuild.target.gnu.cross.exe.897293907" name="Executable" projectType="cdt.managedbuild.target.gnu.cross.exe"/>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="Debug_TI">
+			<resource resourceType="PROJECT" workspacePath="/PLC_DataTrace"/>
+		</configuration>
+		<configuration configurationName="Release">
+			<resource resourceType="PROJECT" workspacePath="/PLC_DataTrace"/>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.internal.ui.text.commentOwnerProjectMappings"/>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.debug.2104477885;cdt.managedbuild.config.gnu.cross.exe.debug.2104477885.;cdt.managedbuild.tool.gnu.cross.cpp.compiler.2114526888;cdt.managedbuild.tool.gnu.cpp.compiler.input.1588763836">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.release.676719489;cdt.managedbuild.config.gnu.cross.exe.release.676719489.;cdt.managedbuild.tool.gnu.cross.c.compiler.1911330829;cdt.managedbuild.tool.gnu.c.compiler.input.514669495">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.debug.2104477885;cdt.managedbuild.config.gnu.cross.exe.debug.2104477885.;cdt.managedbuild.tool.gnu.cross.c.compiler.158671637;cdt.managedbuild.tool.gnu.c.compiler.input.1034740070">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.release.676719489;cdt.managedbuild.config.gnu.cross.exe.release.676719489.;cdt.managedbuild.tool.gnu.cross.cpp.compiler.1869988241;cdt.managedbuild.tool.gnu.cpp.compiler.input.1879095753">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541;cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.;cdt.managedbuild.tool.gnu.cross.c.compiler.913072073;cdt.managedbuild.tool.gnu.c.compiler.input.444149169">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541;cdt.managedbuild.config.gnu.cross.exe.debug.4476076.1225299768.722656963.1156915848.792397541.;cdt.managedbuild.tool.gnu.cross.cpp.compiler.1287203154;cdt.managedbuild.tool.gnu.cpp.compiler.input.2003063255">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets">
+		<buildTargets>
+			<target name="all" path="" targetID="org.eclipse.cdt.build.MakeTargetBuilder">
+				<buildCommand>make</buildCommand>
+				<buildTarget>all</buildTarget>
+				<stopOnError>true</stopOnError>
+				<useDefaultCommand>true</useDefaultCommand>
+				<runAllBuilders>true</runAllBuilders>
+			</target>
+			<target name="clean" path="" targetID="org.eclipse.cdt.build.MakeTargetBuilder">
+				<buildCommand>make</buildCommand>
+				<buildArguments/>
+				<buildTarget>clean</buildTarget>
+				<stopOnError>true</stopOnError>
+				<useDefaultCommand>true</useDefaultCommand>
+				<runAllBuilders>true</runAllBuilders>
+			</target>
+		</buildTargets>
+	</storageModule>
+</cproject>

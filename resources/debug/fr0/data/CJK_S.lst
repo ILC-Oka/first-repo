@@ -1,0 +1,3 @@
+J->C(Simplificado)->C(Tradicional)
+C(Simplificado)->C(Tradicional)->J
+C(Tradicional)->C(Simplificado)->J

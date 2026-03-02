@@ -1,0 +1,20 @@
+None
+NT Link 1:1
+NT Link 1:N
+Mi Procon Port
+Bar-Code Reader
+Temperature Cont.
+Memory Link
+Host Link
+Modem
+
+Siemens
+Mi Computer Link
+Mi Computer Link
+Temperature Cont.
+Modbus(Memobus)RTU
+XtraDrive
+Allen-Bradley DF1
+Allen-Bradley DF1
+Allen-Bradley DF1
+MC Protocol

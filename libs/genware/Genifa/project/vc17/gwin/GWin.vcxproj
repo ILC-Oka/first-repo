@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug Layer|Win32">
+      <Configuration>Debug Layer</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug Unicode Layer|Win32">
+      <Configuration>Debug Unicode Layer</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Layer|Win32">
+      <Configuration>Release Layer</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release Unicode Layer|Win32">
+      <Configuration>Release Unicode Layer</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{FE174933-C2C2-427A-A467-10D02AB84AD1}</ProjectGuid>
+    <RootNamespace>GWin</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Unicode Layer|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Layer|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release Unicode Layer|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release Layer|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>17.0.36414.14</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">
+    <OutDir>.\Debug_Unicode_Layer\</OutDir>
+    <IntDir>.\Debug_Unicode_Layer\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">
+    <OutDir>.\Debug_Layer\</OutDir>
+    <IntDir>.\Debug_Layer\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Layer|Win32'">
+    <OutDir>.\Release_Layer\</OutDir>
+    <IntDir>.\Release_Layer\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Unicode Layer|Win32'">
+    <OutDir>.\Release_Unicode_Layer\</OutDir>
+    <IntDir>.\Release_Unicode_Layer\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_SWPRINTFS;_CRT_SECURE_NO_DEPRECATE;WIN32;_DEBUG;UNICODE;_LIB;CHECK_PARAMETER;CHECK_DRAW_HANDLE;CHECK_ARC_ANGLE;_CRT_NON_CONFORMING_SWPRINTFS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Debug_Unicode_Layer/GWin.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug_Unicode_Layer/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug_Unicode_Layer/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug_Unicode_Layer/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Debug_Unicode_Layer\GWin.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug_Unicode_Layer/GWin.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_DEPRECATE;WIN32;_DEBUG;_LIB;CHECK_PARAMETER;CHECK_DRAW_HANDLE;CHECK_ARC_ANGLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Debug_Layer/GWin.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug_Layer/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug_Layer/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug_Layer/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Debug_Layer\GWin.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug_Layer/GWin.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Layer|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_DEPRECATE;WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Release_Layer/GWin.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release_Layer/</AssemblerListingLocation>
+      <ObjectFileName>.\Release_Layer/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release_Layer/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Release_Layer\GWin.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release_Layer/GWin.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release Unicode Layer|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_SWPRINTFS;_CRT_SECURE_NO_DEPRECATE;WIN32;NDEBUG;UNICODE;_LIB;_CRT_NON_CONFORMING_SWPRINTFS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Release_Unicode_Layer/GWin.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release_Unicode_Layer/</AssemblerListingLocation>
+      <ObjectFileName>.\Release_Unicode_Layer/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release_Unicode_Layer/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Release_Unicode_Layer\GWin.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release_Unicode_Layer/GWin.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\Source\GControl\GBasicControl.c" />
+    <ClCompile Include="..\..\..\Source\GControl\GButton.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\gcachetext.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GControl\GCheckBox.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GControl\GControl.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\ggrid.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GControl\GLabel.c" />
+    <ClCompile Include="..\..\..\Source\GControl\GList.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\gnumbmp.c" />
+    <ClCompile Include="..\..\..\Source\GControl\GPicture.c" />
+    <ClCompile Include="..\..\..\Source\GControl\GProgressBar.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GControl\GRadioButton.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GControl\GScrollBar.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\gscrollbarex.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\gstatictext.c" />
+    <ClCompile Include="..\..\..\Source\GControl\GTextBox.c" />
+    <ClCompile Include="..\..\..\source\gcontrol\gtextboxex.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffect.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectalpha.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectalphagradation.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectblendmask.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectchange.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectcolormode.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectdrawingmode.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectedgeshade.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectfocusshade.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectmove.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectresize.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectrotate.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectslant.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectstretch.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffecttextalpha.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffecttextshade.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffecttransparentcolor.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectviewchange.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\geffect\geffectvisible.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GShape\GLineShape.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSArc.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GShape.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSLine.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSLines.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSOval.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSPie.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSPoly.c" />
+    <ClCompile Include="..\..\..\Source\GShape\GSRect.c" />
+    <ClCompile Include="..\..\..\source\gshape\gsrrect.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GBaseWindow.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GBaseWindowList.c" />
+    <ClCompile Include="..\..\..\source\gwin\gdatabase.c" />
+    <ClCompile Include="..\..\..\source\gwin\gdbchgmgr.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GFrame.c" />
+    <ClCompile Include="..\..\..\source\gwin\gframeanimation.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gwin\gframeanimationframe.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gwin\gframeanimationpanel.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\source\gwin\gframeanimationscreen.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Layer|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug Unicode Layer|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GWin\GObject.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GPanel.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GScreen.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GStringList.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GSVFrame.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GWDC.c" />
+    <ClCompile Include="..\..\..\Source\GWin\GWindow.c" />
+    <ClCompile Include="..\..\..\source\gwin\gwingpimsupport.c" />
+    <ClCompile Include="..\..\..\Source\Util\GBDList.c" />
+    <ClCompile Include="..\..\..\Source\Util\GCBlink.c" />
+    <ClCompile Include="..\..\..\source\util\gdirtyrect.c" />
+    <ClCompile Include="..\..\..\source\util\VersionInfo.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\include\gbasewindow.h" />
+    <ClInclude Include="..\..\..\include\gbasewindowlist.h" />
+    <ClInclude Include="..\..\..\include\gbasiccontrol.h" />
+    <ClInclude Include="..\..\..\include\gbdlist.h" />
+    <ClInclude Include="..\..\..\include\gbutton.h" />
+    <ClInclude Include="..\..\..\INCLUDE\GCBlink.h" />
+    <ClInclude Include="..\..\..\include\gcheckbox.h" />
+    <ClInclude Include="..\..\..\include\gcontrol.h" />
+    <ClInclude Include="..\..\..\include\gdatabase.h" />
+    <ClInclude Include="..\..\..\include\gdbchgmgr.h" />
+    <ClInclude Include="..\..\..\include\geffect.h" />
+    <ClInclude Include="..\..\..\include\geffectalpha.h" />
+    <ClInclude Include="..\..\..\include\geffectalphagradation.h" />
+    <ClInclude Include="..\..\..\include\geffectblendmask.h" />
+    <ClInclude Include="..\..\..\include\geffectchange.h" />
+    <ClInclude Include="..\..\..\include\geffectcolormode.h" />
+    <ClInclude Include="..\..\..\include\geffectdrawingmode.h" />
+    <ClInclude Include="..\..\..\include\geffectedgeshade.h" />
+    <ClInclude Include="..\..\..\include\geffectfocusshade.h" />
+    <ClInclude Include="..\..\..\include\geffectmove.h" />
+    <ClInclude Include="..\..\..\include\geffectresize.h" />
+    <ClInclude Include="..\..\..\include\geffectrotate.h" />
+    <ClInclude Include="..\..\..\include\geffectslant.h" />
+    <ClInclude Include="..\..\..\include\geffectstretch.h" />
+    <ClInclude Include="..\..\..\include\geffecttextalpha.h" />
+    <ClInclude Include="..\..\..\include\geffecttextshade.h" />
+    <ClInclude Include="..\..\..\include\geffecttransparentcolor.h" />
+    <ClInclude Include="..\..\..\include\geffectviewchange.h" />
+    <ClInclude Include="..\..\..\include\geffectvisible.h" />
+    <ClInclude Include="..\..\..\INCLUDE\genifa.h" />
+    <ClInclude Include="..\..\..\INCLUDE\GEvent.h" />
+    <ClInclude Include="..\..\..\include\gframe.h" />
+    <ClInclude Include="..\..\..\include\gframeanimation.h" />
+    <ClInclude Include="..\..\..\include\gframeanimationframe.h" />
+    <ClInclude Include="..\..\..\include\gframeanimationpanel.h" />
+    <ClInclude Include="..\..\..\include\gframeanimationscreen.h" />
+    <ClInclude Include="..\..\..\include\ggrid.h" />
+    <ClInclude Include="..\..\..\include\glabel.h" />
+    <ClInclude Include="..\..\..\include\glineshape.h" />
+    <ClInclude Include="..\..\..\include\glist.h" />
+    <ClInclude Include="..\..\..\include\gobject.h" />
+    <ClInclude Include="..\..\..\include\gpanel.h" />
+    <ClInclude Include="..\..\..\include\gpicture.h" />
+    <ClInclude Include="..\..\..\include\gprivate.h" />
+    <ClInclude Include="..\..\..\include\gprogressbar.h" />
+    <ClInclude Include="..\..\..\include\gradiobutton.h" />
+    <ClInclude Include="..\..\..\include\gsarc.h" />
+    <ClInclude Include="..\..\..\include\gscreen.h" />
+    <ClInclude Include="..\..\..\include\gscrollbar.h" />
+    <ClInclude Include="..\..\..\include\gscrollbarex.h" />
+    <ClInclude Include="..\..\..\include\gshape.h" />
+    <ClInclude Include="..\..\..\include\gsline.h" />
+    <ClInclude Include="..\..\..\include\gslines.h" />
+    <ClInclude Include="..\..\..\include\gsoval.h" />
+    <ClInclude Include="..\..\..\include\gspie.h" />
+    <ClInclude Include="..\..\..\include\gspoly.h" />
+    <ClInclude Include="..\..\..\include\gsrect.h" />
+    <ClInclude Include="..\..\..\include\gsrrect.h" />
+    <ClInclude Include="..\..\..\include\gstatictext.h" />
+    <ClInclude Include="..\..\..\include\gstringlist.h" />
+    <ClInclude Include="..\..\..\include\gsvframe.h" />
+    <ClInclude Include="..\..\..\include\gtextbox.h" />
+    <ClInclude Include="..\..\..\include\gtextboxex.h" />
+    <ClInclude Include="..\..\..\include\gwdc.h" />
+    <ClInclude Include="..\..\..\include\gwin.h" />
+    <ClInclude Include="..\..\..\include\gwindow.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

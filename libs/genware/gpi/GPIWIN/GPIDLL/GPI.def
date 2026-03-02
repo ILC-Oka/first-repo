@@ -1,0 +1,30 @@
+; GPI.def : DLL 用のモジュール パラメータ宣言
+
+LIBRARY      "GPI"
+DESCRIPTION  'GPI Windows Dynamic Link Library'
+
+EXPORTS
+    ; 明示的なエクスポートはここへ記述できます
+;	GPIInitPlatform			@1
+;	GPIQuitPlatform			@2
+;	GPIGetVramHandle		@3
+;	GPIReleaseVramHandle	@4
+;	GPIPlotPixel			@5
+;	GPIPlotPixels			@6
+;	GPIPlotNextPixel		@7
+;	GPIFlushScreen			@8
+	GPIInitFont				@9
+	GPILoadFont				@10
+	GPISetSize				@11
+	GPIGetSize				@12
+	GPISetFontAttribute		@13
+	GPIGetFontAttribute		@14
+	GPISetFontUserAttribute	@15
+	GPIGetFontUserAttribute	@16
+	GPIGetFontPattern		@17
+	GPIReleaseFont			@18
+	GPIQuitFont				@19
+	GPISetWorkArea			@20
+	GPIGetFontCount			@21
+	GPIGetFontInformation	@22
+	GPIPreProcessString		@23

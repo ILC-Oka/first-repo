@@ -1,0 +1,20 @@
+[Unit]
+Description=My X11 Application
+After=xorg.service
+Requires=xorg.service
+
+[Service]
+#Type=simple
+Type=forking
+#User=root
+Environment="DISPLAY=:0"
+# 必要なら以下も指定 Environment="XAUTHORITY=/home/root/.Xauthority"
+ExecStartPre=/bin/sh -c 'for i in $(seq 1 40); do xdpyinfo -display :0 >/dev/null 2>&1 && exit 0; sleep 1; done; exit 1'
+ExecStart=/bin/bash /home/root/start.sh
+Restart=no
+WorkingDirectory=/home/root
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=graphical.target

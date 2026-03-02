@@ -1,0 +1,826 @@
+﻿//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU DISCARDABLE 
+BEGIN
+    POPUP "ﾌｧｲﾙ(&F)"
+    BEGIN
+        MENUITEM "ﾌﾟﾛｼﾞｪｸﾄ選択(&P)...",         IDM_PROJECT
+        MENUITEM "画面選択(&G)...",             IDM_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&X)",                    IDM_EXIT
+    END
+    POPUP "表示(&V)"
+    BEGIN
+        MENUITEM "ﾀｲﾄﾙ(&T)",                    IDM_TITLE
+        MENUITEM "ﾒﾆｭｰ(&M)",                    IDM_MENUBAR
+        MENUITEM "全画面(&F)",                  IDM_FULLSCREEN
+    END
+    POPUP "ｵﾌﾟｼｮﾝ(&O)"
+    BEGIN
+        MENUITEM "数値文字入力ﾓｰﾄﾞ(&C)",        IDM_CURSOR_MODE
+        MENUITEM "銘板ｱﾄﾞﾚｽ表示(&D)",           IDM_CAPTION_MODE
+        MENUITEM SEPARATOR
+        MENUITEM "製品情報(&A)...",             IDM_ABOUT
+    END
+END
+
+IDR_MENU2 MENU DISCARDABLE 
+BEGIN
+    POPUP "ﾌｧｲﾙ(&F)"
+    BEGIN
+        MENUITEM "ﾌﾟﾛｼﾞｪｸﾄ選択(&P)...",         IDM_PROJECT
+        MENUITEM "画面選択(&G)...",             IDM_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&X)",                    IDM_EXIT
+    END
+    POPUP "表示(&V)"
+    BEGIN
+        MENUITEM "ﾀｲﾄﾙ(&T)",                    IDM_TITLE
+        MENUITEM "ﾒﾆｭｰ(&M)",                    IDM_MENUBAR
+        MENUITEM "全画面(&F)",                  IDM_FULLSCREEN
+    END
+    POPUP "ｵﾌﾟｼｮﾝ(&O)"
+    BEGIN
+        MENUITEM "数値文字入力ﾓｰﾄﾞ(&C)",        IDM_CURSOR_MODE
+        MENUITEM "銘板ｱﾄﾞﾚｽ表示(&D)",           IDM_CAPTION_MODE
+        MENUITEM SEPARATOR
+        MENUITEM "ﾄﾚｰｽ設定(&T)...",             IDM_TRACE_SET
+        MENUITEM "ﾄﾚｰｽｳｨﾝﾄﾞｳ(&W)",              IDM_TRACE
+        MENUITEM "ﾄﾚｰｽ実行(&G)",                IDM_TRACE_START
+        MENUITEM "ﾄﾚｰｽ停止(&S)",                IDM_TRACE_STOP
+        MENUITEM SEPARATOR
+        MENUITEM "製品情報(&A)...",             IDM_ABOUT
+    END
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 240
+        TOPMARGIN, 8
+        BOTTOMMARGIN, 61
+    END
+
+    IDD_PASSWORD, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_SCREEN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 236
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 158
+    END
+
+    IDD_DATE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_TIME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_TRACE_SET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 174
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 174
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUT DIALOG DISCARDABLE  0, 0, 247, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "製品情報"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,190,14,50,14
+    LTEXT           "IDS_VERSION",IDC_STATIC1,7,17,169,10
+    LTEXT           "Copyright (C) INTERNATIONAL LABORATORY CORPORATION.",
+                    IDC_STATIC,7,33,233,13
+    LTEXT           "All Rights Reserved. 1998-1999",IDC_STATIC,7,48,233,13
+END
+
+IDD_PASSWORD DIALOG DISCARDABLE  0, 0, 183, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ﾊﾟｽﾜｰﾄﾞ"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,60,47,50,14
+    LTEXT           "ﾊﾟｽﾜｰﾄﾞを入力してください。",IDC_STATIC,7,7,132,12
+    PUSHBUTTON      "ｷｰﾎﾞｰﾄﾞ",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_SCREEN DIALOG DISCARDABLE  0, 0, 243, 165
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "画面選択"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,128,144,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,186,144,50,14
+    LISTBOX         IDC_LIST1,7,7,229,122,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+IDD_DATE DIALOG DISCARDABLE  0, 0, 183, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "日付入力"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,60,47,50,14
+    LTEXT           "新しい日付を入力してください。(年.月.日)",IDC_STATIC,7,
+                    7,132,12
+    PUSHBUTTON      "ｷｰﾎﾞｰﾄﾞ",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_TIME DIALOG DISCARDABLE  0, 0, 183, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "時刻入力"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,60,47,50,14
+    LTEXT           "新しい時刻を入力してください。(時.分.秒)",IDC_STATIC,7,
+                    7,132,12
+    PUSHBUTTON      "ｷｰﾎﾞｰﾄﾞ",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_TRACE_SET DIALOG DISCARDABLE  0, 0, 182, 181
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "トレース設定"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,7,160,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,60,160,50,14
+    PUSHBUTTON      "ｷｰﾎﾞｰﾄﾞ",IDC_KEYBOARD,126,160,50,14
+    EDITTEXT        IDC_EDIT_PASSWORD,119,5,55,16,ES_AUTOHSCROLL
+    LTEXT           "ﾄﾚｰｽ行数\n(次回ｳｨﾝﾄﾞｳ作成時より有効)",IDC_STATIC,13,4,
+                    100,22
+    CONTROL         "GetDllInfo",IDC_CHECK1,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,28,69,13
+    CONTROL         "GetPartsInfo",IDC_CHECK2,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,42,69,13
+    CONTROL         "xxxxInit",IDC_CHECK3,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,56,69,13
+    CONTROL         "xxxxQuit",IDC_CHECK4,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,70,69,13
+    CONTROL         "xxxxRefresh",IDC_CHECK5,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,84,69,13
+    CONTROL         "xxxxOnEvent",IDC_CHECK6,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,98,69,13
+    CONTROL         "xxxxOffEvent",IDC_CHECK7,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,112,69,13
+    CONTROL         "xxxxFlickerOn",IDC_CHECK8,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,28,69,13
+    CONTROL         "xxxxFlickerOff",IDC_CHECK9,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,42,69,13
+    CONTROL         "xxxxConfirm",IDC_CHECK10,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,56,69,13
+    CONTROL         "xxxxListBar",IDC_CHECK11,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,70,69,13
+    CONTROL         "xxxxNextCell",IDC_CHECK12,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,84,69,13
+    CONTROL         "xxxxTimer",IDC_CHECK13,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,98,69,13
+    CONTROL         "xxxxPostQueryFunc",IDC_CHECK14,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,112,69,13
+    PUSHBUTTON      "ﾄﾚｰｽﾊﾞｯﾌｧｸﾘｱ",IDC_CLEAR,7,137,167,15
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "icon1.ico"
+IDI_ICON2               ICON    DISCARDABLE     "icon2.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_TOOLBAR1 TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDM_PROJECT
+    BUTTON      IDM_PAGE
+    SEPARATOR
+    BUTTON      IDM_TITLE
+    BUTTON      IDM_MENUBAR
+    BUTTON      IDM_FULLSCREEN
+    SEPARATOR
+    BUTTON      IDM_CURSOR_MODE
+    BUTTON      IDM_ABOUT
+END
+
+IDR_TOOLBAR2 TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDM_PROJECT
+    BUTTON      IDM_PAGE
+    SEPARATOR
+    BUTTON      IDM_TITLE
+    BUTTON      IDM_MENUBAR
+    BUTTON      IDM_TITLEBAR
+    BUTTON      IDM_STATUSBAR
+    BUTTON      IDM_FULLSCREEN
+    SEPARATOR
+    BUTTON      IDM_CURSOR_MODE
+    BUTTON      IDM_ABOUT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_TOOLBAR1            BITMAP  DISCARDABLE     "toolbar1.bmp"
+IDR_TOOLBAR2            BITMAP  DISCARDABLE     "toolbar2.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_APPNAME             "INTA HMI RUN"
+    IDS_CLIENTNAME          "INTA_HMI_CLIENT"
+    IDS_DEBUGWINDOW         "%s TRACE"
+    IDS_CURSORMODE_ON       "ｶｰｿﾙﾓｰﾄﾞ OFF"
+    IDS_CURSORMODE_OFF      "ｶｰｿﾙﾓｰﾄﾞ ON"
+    IDS_CHILDNAME           "INTA_HMI_CHILD"
+    IDS_PROJECT_SELECT      "ﾌﾟﾛｼﾞｪｸﾄ選択"
+    IDS_PROJECT_OPEN        "ﾌﾟﾛｼﾞｪｸﾄを開く"
+    IDS_PROJECT_FILE        "ﾌﾟﾛｼﾞｪｸﾄﾌｧｲﾙ(*.IPP)"
+    IDS_APPNAME2            "%s-%s"
+    IDS_APPNAME3            "%s-%s-%03d:%s"
+    IDS_ABOUT_APP           "%s %s"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_OUTOF_MEMORY        "ﾒﾓﾘ不足のため処理を続行できません[FUNC:%u]。"
+    IDS_WINDOW_ERROR        "ｳｨﾝﾄﾞｳ作成ｴﾗｰです。"
+    IDS_PASSWORD_ERR        "ﾊﾟｽﾜｰﾄﾞが違います。"
+    IDS_PASSWORD_ERR3       "ﾊﾟｽﾜｰﾄﾞを3回間違えました。ﾊﾟｽﾜｰﾄﾞ入力を中止します。"
+    IDS_VLINKS_OPEN_ERR     "通信ｵｰﾌﾟﾝ処理に失敗しました。終了しますか？\n[PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_VLINKS_ERR          "通信ｴﾗｰが発生しました。終了しますか？\n[PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_VLINKS_WRITE_ERR    "今回の書込みは無効となりました。"
+    IDS_PROJECT_STOP        "ﾌﾟﾛｼﾞｪｸﾄの読み出しを中止しました。"
+    IDS_PROJECT_CLOSE       "現在のﾌﾟﾛｼﾞｪｸﾄを終了しますか？"
+    IDS_CB_SIZE_ERR         "CBｻｲｽﾞが範囲外です。"
+    IDS_CW_SIZE_ERR         "CWｻｲｽﾞが範囲外です。"
+    IDS_PROJECT_ERR         "ﾌﾟﾛｼﾞｪｸﾄ読み出しｴﾗｰです[ERR:%d]。"
+    IDS_VLINKS_ERR2         "通信ｴﾗｰが発生しました。終了しますか？\n[Reopen PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_MUTEX_ERR           "排他ｾﾏﾌｫの作成に失敗しました。"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDM_PROJECT             "ﾌﾟﾛｼﾞｪｸﾄﾌｧｲﾙの選択\nﾌﾟﾛｼﾞｪｸﾄ選択"
+    IDM_PAGE                "ﾍﾟｰｼﾞの選択\nﾍﾟｰｼﾞ選択"
+    IDM_EXIT                "終了\n終了"
+    IDM_CURSOR_MODE         "ｶｰｿﾙﾓｰﾄﾞの切り替え\nｶｰｿﾙﾓｰﾄﾞの切り替え"
+    IDM_ABOUT               "製品情報の表示\n製品情報表示"
+    ID_BUTTON40007          "ﾌﾟﾛｼﾞｪｸﾄﾌｧｲﾙの選択\nﾌﾟﾛｼﾞｪｸﾄ選択"
+    IDM_TITLE               "ﾂｰﾙﾊﾞｰの表示・非表示\nﾂｰﾙﾊﾞｰ表示・非表示"
+    IDM_TOOLBAR             "ﾂｰﾙﾊﾞｰの表示・非表示\nﾂｰﾙﾊﾞｰ表示・非表示"
+    IDM_STATUSBAR           "ｽﾃｰﾀｽﾊﾞｰの表示・非表示\nｽﾃｰﾀｽﾊﾞｰ表示・非表示"
+    IDM_FULLSCREEN          "全画面表示・ｳｨﾝﾄﾞｳ表示・非表示\n全画面表示・ｳｨﾝﾄﾞｳ表示"
+    IDM_MENUBAR             "ﾒﾆｭｰの表示・非表示\nﾒﾆｭｰ表示・非表示"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_NOLOAD_PROJ         "ﾌﾟﾛｼﾞｪｸﾄを選択してください。"
+    IDS_NO_RKDLL            "ｷｰﾎﾞｰﾄﾞﾗｲﾌﾞﾗﾘ RK.DLL がﾛｰﾄﾞできません。"
+    IDS_NO_RKEY             "ｷｰﾎﾞｰﾄﾞﾗｲﾌﾞﾗﾘ RK.DLL が正しくありません。"
+    IDS_ERR_RKEY            "仮想ｷｰﾎﾞｰﾄﾞが表示できませんでした。"
+    IDS_NO_RTKDLL           "ｷｰﾎﾞｰﾄﾞﾗｲﾌﾞﾗﾘ RTK.DLL がロﾛｰﾄﾞできません。"
+    IDS_NO_RTKEY            "ｷｰﾎﾞｰﾄﾞﾗｲﾌﾞﾗﾘ RTK.DLL が正しくありません。"
+    IDS_ERR_RTKEY           "ﾃﾝｷｰﾊﾟｯﾄﾞが表示できませんでした。"
+    IDS_PAGE_ERR            "ﾍﾟｰｼﾞﾌｧｲﾙ読み出しｴﾗｰです。\n[Page:%d ERR:%d]"
+    IDS_NEW_TIME            "新しい時刻をｾｯﾄしてよろしいですか？\n%d時%d分%d秒"
+    IDS_NEW_DATE            "新しい日付をｾｯﾄしてよろしいですか？\n%d年%d月%d日"
+    IDS_DATE_ERR            "日付が正しくありません。"
+    IDS_TIME_ERR            "時刻が正しくありません。"
+    IDS_USERDLL_ERR         "ﾕｰｻﾞDLLにてｴﾗｰが発生しました。\n[DLL:%s FUNC:%s ERR:%d]"
+    IDS_USERDLL_ERR2        "このﾕｰｻﾞDLLは使用できません。\n[DLL:%s]"
+    IDS_USERDLL_ERR3        "ﾕｰｻﾞDLL数が多すぎます。最大%u個です。"
+    IDS_USERDLL_NON         "使用されているﾕｰｻﾞDLLがありません。\n[DLL:%s]"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_USERACT_NON         "使用されているﾕｰｻﾞ部品がありません。\n[DLL:%s PART:%s]"
+    IDS_VLINKS_ERR3         "通信ｴﾗｰが発生しました。終了しますか？\n[PC:%u CM:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_DO_WRITE            "書込みますか？"
+    IDS_PNL_CLOSE           "終了しますか？"
+    IDS_SYS_CLOSE           "ｼｽﾃﾑを終了しますか？"
+    IDS_DO_WRITE2           "書込みますか？\n[%s]"
+    IDS_UPPER_LIMIT         "入力上限値を超えています。\n[入力:%s 上限値:%s]"
+    IDS_LOWER_LIMIT         "入力下限値を超えています。\n[入力:%s 下限値:%s]"
+    IDS_INPUT_FREE          "Free"
+    IDS_DATE_ERR2           "日付が変更できませんでした。"
+    IDS_TIME_ERR2           "時刻が変更できませんでした。"
+    IDS_NO_CMDLL            "CMｻﾎﾟｰﾄDLLがありません。\n[%s]"
+    IDS_NO_CMDLL2           "CMｻﾎﾟｰﾄDLLが正しくありません。\n[%s]"
+    IDS_LOCAL_OVER          "１ﾍﾟｰｼﾞで設定可能なﾛｰｶﾙﾃﾞﾊﾞｲｽは%d個までです。"
+    IDS_INVALID_INPUT       "入力が間違っています。\n[%s]"
+    IDS_BUFFER_SIZE_ERR     "ﾄﾚｰｽ行指定は1～%d行までです。"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_DO_HDCOPY           "画面ﾊｰﾄﾞｺﾋﾟｰを実行しますか？"
+    IDS_ERR_DUALSTART       "RUNは既に起動されています。"
+    IDS_ERR_TOOMANYWINDOW   "これ以上ﾎﾟｯﾌﾟｱｯﾌﾟｳｨﾝﾄﾞｳを同時に開くことはできません。"
+    IDS_ERR_BASENOTOPEN     "ﾍﾞｰｽ画面を開かずにﾎﾟｯﾌﾟｱｯﾌﾟｳｲﾝﾄﾞｳを開くことはできません。"
+END
+
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 英語 (ｱﾒﾘｶ) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU DISCARDABLE 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "Open &project...",            IDM_PROJECT
+        MENUITEM "Select pa&ge...",             IDM_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "&Quit",                       IDM_EXIT
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Title",                      IDM_TITLE
+        MENUITEM "&Menu",                       IDM_MENUBAR
+        MENUITEM "&Full screen",                IDM_FULLSCREEN
+    END
+    POPUP "&Options"
+    BEGIN
+        MENUITEM "&Input mode",                 IDM_CURSOR_MODE
+        MENUITEM "&Caption mode",               IDM_CAPTION_MODE
+        MENUITEM SEPARATOR
+        MENUITEM "&About product Information",  IDM_ABOUT
+    END
+END
+
+IDR_MENU2 MENU DISCARDABLE 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "Open &project...",            IDM_PROJECT
+        MENUITEM "Select pa&ge...",             IDM_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "&Quit",                       IDM_EXIT
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Title",                      IDM_TITLE
+        MENUITEM "&Menu",                       IDM_MENUBAR
+        MENUITEM "&Full screen",                IDM_FULLSCREEN
+    END
+    POPUP "&Options"
+    BEGIN
+        MENUITEM "&Input mode",                 IDM_CURSOR_MODE
+        MENUITEM "&Caption mode",               IDM_CAPTION_MODE
+        MENUITEM SEPARATOR
+        MENUITEM "&Trace setting...",           IDM_TRACE_SET
+        MENUITEM "Trace &window",               IDM_TRACE
+        MENUITEM "&Start trace",                IDM_TRACE_START
+        MENUITEM "Sto&p trace",                 IDM_TRACE_STOP
+        MENUITEM SEPARATOR
+        MENUITEM "&About product Information...", IDM_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 239
+        TOPMARGIN, 8
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_PASSWORD, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_SCREEN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 236
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 149
+    END
+
+    IDD_DATE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 175
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_TIME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 168
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 62
+    END
+
+    IDD_TRACE_SET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 174
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 174
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUT DIALOG DISCARDABLE  0, 0, 246, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "Product Information"
+FONT 9, "Courier"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,189,14,50,14
+    LTEXT           "IDS_VERSION",IDC_STATIC1,7,18,180,10
+    LTEXT           "Copyright (C) INTERNATIONAL LABORATORY CORPORATION",
+                    IDC_STATIC,7,33,232,13
+    LTEXT           "All Rights Reserved. 1998-1999",IDC_STATIC,7,48,232,13
+END
+
+IDD_PASSWORD DIALOG DISCARDABLE  0, 0, 183, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "PASSWORD"
+FONT 9, "Courier"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,60,47,50,14
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    LTEXT           "Input password.",IDC_STATIC,7,7,132,12
+    PUSHBUTTON      "Keyboard",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_SCREEN DIALOG DISCARDABLE  0, 0, 243, 156
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Page list"
+FONT 9, "Courier"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,128,135,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,186,135,50,14
+    LISTBOX         IDC_LIST1,7,7,229,122,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+IDD_DATE DIALOG DISCARDABLE  0, 0, 183, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "DATE"
+FONT 9, "Courier"
+BEGIN
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,60,47,50,14
+    LTEXT           "Input new date.(year.month.day)",IDC_STATIC,7,7,132,12
+    PUSHBUTTON      "Keyboard",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_TIME DIALOG DISCARDABLE  0, 0, 176, 69
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "TIME"
+FONT 9, "Courier"
+BEGIN
+    EDITTEXT        IDC_EDIT_PASSWORD,7,23,156,16,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,47,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,60,47,50,14
+    LTEXT           "Input new time.(hour.minute.second)",IDC_STATIC,7,7,153,
+                    12
+    PUSHBUTTON      "Keyboard",IDC_KEYBOARD,115,47,50,14
+END
+
+IDD_TRACE_SET DIALOG DISCARDABLE  0, 0, 182, 181
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "TRACE SETTING"
+FONT 9, "Courier"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,7,160,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,60,160,50,14
+    PUSHBUTTON      "Keyboard",IDC_KEYBOARD,126,160,50,14
+    EDITTEXT        IDC_EDIT_PASSWORD,119,5,55,16,ES_AUTOHSCROLL
+    LTEXT           "Number of trace lines",IDC_STATIC,13,4,92,15
+    CONTROL         "GetDllInfo",IDC_CHECK1,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,28,69,13
+    CONTROL         "GetPartsInfo",IDC_CHECK2,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,42,69,13
+    CONTROL         "xxxxInit",IDC_CHECK3,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,56,69,13
+    CONTROL         "xxxxQuit",IDC_CHECK4,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,70,69,13
+    CONTROL         "xxxxRefresh",IDC_CHECK5,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,84,69,13
+    CONTROL         "xxxxOnEvent",IDC_CHECK6,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,98,69,13
+    CONTROL         "xxxxOffEvent",IDC_CHECK7,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,112,69,13
+    CONTROL         "xxxxFlickerOn",IDC_CHECK8,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,28,69,13
+    CONTROL         "xxxxFlickerOff",IDC_CHECK9,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,42,69,13
+    CONTROL         "xxxxConfirm",IDC_CHECK10,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,56,69,13
+    CONTROL         "xxxxListBar",IDC_CHECK11,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,70,69,13
+    CONTROL         "xxxxNextCell",IDC_CHECK12,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,84,69,13
+    CONTROL         "xxxxTimer",IDC_CHECK13,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,98,69,13
+    CONTROL         "xxxxPostQueryFunc",IDC_CHECK14,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,99,112,61,12
+    PUSHBUTTON      "Trace buffer clear",IDC_CLEAR,7,137,167,15
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_TOOLBAR1 TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDM_PROJECT
+    BUTTON      IDM_PAGE
+    SEPARATOR
+    BUTTON      IDM_TITLE
+    BUTTON      IDM_MENUBAR
+    BUTTON      IDM_FULLSCREEN
+    SEPARATOR
+    BUTTON      IDM_CURSOR_MODE
+    BUTTON      IDM_ABOUT
+END
+
+IDR_TOOLBAR2 TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDM_PROJECT
+    BUTTON      IDM_PAGE
+    SEPARATOR
+    BUTTON      IDM_TITLE
+    BUTTON      IDM_MENUBAR
+    BUTTON      IDM_TITLEBAR
+    BUTTON      IDM_STATUSBAR
+    BUTTON      IDM_FULLSCREEN
+    SEPARATOR
+    BUTTON      IDM_CURSOR_MODE
+    BUTTON      IDM_ABOUT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_TOOLBAR1            BITMAP  DISCARDABLE     "bmp00001.bmp"
+IDR_TOOLBAR2            BITMAP  DISCARDABLE     "toolbar3.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_APPNAME             "INTA HMI RUN"
+    IDS_CLIENTNAME          "INTA_HMI_CLIENT"
+    IDS_DEBUGWINDOW         "%s DEBUG"
+    IDS_CURSORMODE_ON       "Cursor mode OFF"
+    IDS_CURSORMODE_OFF      "Cursor mode ON"
+    IDS_CHILDNAME           "INTA_HMI_CHILD"
+    IDS_PROJECT_SELECT      "SELECT PROJECT"
+    IDS_PROJECT_OPEN        "Open project"
+    IDS_PROJECT_FILE        "Project file(*.IPP)"
+    IDS_APPNAME2            "%s-%s"
+    IDS_APPNAME3            "%s-%s-%03d:%s"
+    IDS_ABOUT_APP           "%s %s"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_OUTOF_MEMORY        "Out of memory[%u]."
+    IDS_WINDOW_ERROR        "Window creation error."
+    IDS_PASSWORD_ERR        "Password error."
+    IDS_PASSWORD_ERR3       "Password error more than 3 times. Password input canceled."
+    IDS_VLINKS_OPEN_ERR     "Communication open error. Quit?\n[PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_VLINKS_ERR          "Communication error. Exit?\n[PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_VLINKS_WRITE_ERR    "Write operation is ignored."
+    IDS_PROJECT_STOP        "Project open stopped."
+    IDS_PROJECT_CLOSE       "Close the current project and quit INTA HMI RUN ?"
+    IDS_CB_SIZE_ERR         "CB size is out of range."
+    IDS_CW_SIZE_ERR         "CW size is out of range."
+    IDS_PROJECT_ERR         "Project file load error[ERR:%d]."
+    IDS_VLINKS_ERR2         "Communication error[%d]. Quit?\n[Reopen PC:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_MUTEX_ERR           "Cannot create a mutex object."
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDM_PROJECT             "Project select\nProject select"
+    IDM_PAGE                "Page select\nPage select"
+    IDM_EXIT                "Quit\nQuit"
+    IDM_TITLE               "Show/hide title\nShow/hide title"
+    IDM_TOOLBAR             "Show/hide toolbar\nShow/hide toolbar"
+    IDM_STATUSBAR           "Show/hide statuc bar\nShow/hide status bar"
+    IDM_FULLSCREEN          "Full screen/Window\nFull screen/Window"
+    IDM_MENUBAR             "Show/hide menu\nShow/hide menu"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_NOLOAD_PROJ         "Load project files."
+    IDS_NO_RKDLL            "Cannot load the virtual keyborad library RK.DLL."
+    IDS_NO_RKEY             "This RK.DLL is not the virtual keyboard library."
+    IDS_ERR_RKEY            "Cannot create the virtual keyboard dialog."
+    IDS_NO_RTKDLL           "Cannot load the virtual keyborad library RTK.DLL."
+    IDS_NO_RTKEY            "This RTK.DLL is not the virtual keyboard library."
+    IDS_ERR_RTKEY           "Cannot create the virtual keyboard dialog."
+    IDS_PAGE_ERR            "Page file load error.\n[Page:%d ERR:%d]"
+    IDS_NEW_TIME            "Set the system time?\n%do'cklock %d minutes %dseconds"
+    IDS_NEW_DATE            "Set the system date？\n%d(year) %d(month) %d(day)"
+    IDS_DATE_ERR            "Incorrect date format."
+    IDS_TIME_ERR            "Incorrect time format."
+    IDS_USERDLL_ERR         "User DLL error.\n[DLL:%s FUNC:%s ERR:%d]"
+    IDS_USERDLL_ERR2        "Cannot use the user DLL.\n[DLL:%s]"
+    IDS_USERDLL_ERR3        "Too many user DLLs exist. The maximum size is %u."
+    IDS_USERDLL_NON         "User dll is not found.\n[DLL:%s]"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_USERACT_ACT         "User parts DLL not found.\n[DLL:%s PART:%s]"
+    IDS_VLINKS_ERR3         "Communication error. Exit?\n[PC:%u CM:%u FUNC:%u ERR:%u PP:%u]"
+    IDS_DO_WRITE            "Write OK?"
+    IDS_PNL_CLOSE           "Quit OK?"
+    IDS_SYS_CLOSE           "Shutdown the system OK?"
+    IDS_DO_WRITE2           "Write OK?\n[%s]"
+    IDS_UPPER_LIMIT         "Out of upper range.\n[INPUT:%s LIMIT:%s]"
+    IDS_LOWER_LIMIT         "Out of lower range.\n[INPUT:%s LIMIT:%s]"
+    IDS_INPUT_FREE          "Free"
+    IDS_DATE_ERR2           "Cannot set the system date."
+    IDS_TIME_ERR2           "Cannot set the system time."
+    IDS_NO_CMDLL            "Cannot load DLL.\n[%s]"
+    IDS_NO_CMDLL2           "Invaild DLL.\n[%s]"
+    IDS_LOCAL_OVER          "Too many local device. The maximum size is %d points."
+    IDS_INVALID_INPUT       "Invalid input data.\n[%s]"
+    IDS_BUFFER_SIZE_ERR     "Trace buffer range is 1-%d."
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_DO_HDCOPY           "Start hard copy OK?"
+    IDS_ERR_DUALSTART       "RUN already executing."
+    IDS_ERR_TOOMANYWINDOW   "Too many popup windows."
+    IDS_ERR_BASENOTOPEN     "Cannot open a popup window without a base window."
+END
+
+#endif    // 英語 (ｱﾒﾘｶ) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

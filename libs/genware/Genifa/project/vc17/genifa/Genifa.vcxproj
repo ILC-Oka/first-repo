@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug_Unicode|Win32">
+      <Configuration>Debug_Unicode</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Unicode|Win32">
+      <Configuration>Release_Unicode</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{575DE7DD-FC0F-45A5-810B-5B3FDC2DEC65}</ProjectGuid>
+    <RootNamespace>Genifa</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Unicode|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release_Unicode|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>17.0.36414.14</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release\</OutDir>
+    <IntDir>.\Release\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>.\Debug\</OutDir>
+    <IntDir>.\Debug\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Unicode|Win32'">
+    <OutDir>.\Release_Unicode\</OutDir>
+    <IntDir>.\Release_Unicode\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'">
+    <OutDir>.\Debug_Unicode\</OutDir>
+    <IntDir>.\Debug_Unicode\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeaderOutputFile>.\Release/Genifa.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Release\Genifa.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release/Genifa.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;CHECK_DRAW_HANDLE;CHECK_PARAMETER;CHECK_FONT_LOAD;CHECK_MEM;CHECK_PATTERN_NUM;CHECK_DASH_NUM;CHECK_ARC_ANGLE;CHECK_IMAGE_DATA;CHECK_INITPLATFORM;CHECK_INITFONT;CHECK_CLIP_RECT;CHECK_GPI_FUNCTION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Debug/Genifa.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Debug\Genifa.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug/Genifa.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Unicode|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;UNICODE;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeaderOutputFile>.\Release_Unicode/Genifa.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release_Unicode/</AssemblerListingLocation>
+      <ObjectFileName>.\Release_Unicode/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release_Unicode/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Release_Unicode\Genifa.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release_Unicode/Genifa.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>..\..\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;UNICODE;_LIB;CHECK_DRAW_HANDLE;CHECK_PARAMETER;CHECK_FONT_LOAD;CHECK_MEM;CHECK_PATTERN_NUM;CHECK_DASH_NUM;CHECK_ARC_ANGLE;CHECK_IMAGE_DATA;CHECK_INITPLATFORM;CHECK_INITFONT;CHECK_CLIP_RECT;CHECK_GPI_FUNCTION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Debug_Unicode/Genifa.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug_Unicode/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug_Unicode/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug_Unicode/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>OldStyle</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>.\Debug_Unicode\Genifa.lib</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Lib>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug_Unicode/Genifa.bsc</OutputFile>
+    </Bscmake>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\Source\GDraw\GDBeginDraw.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdbitblt.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdbitblttransform.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDCalcBorderRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDChangeDrawFuncTable.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdclearchangepalettedata.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDCloseDrawHandle.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdcreateddbpal.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdcreatevram.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDCreateVVram.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDefineFillPattern.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDefinePenDash.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gddeletevram.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawArc.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawBezier.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionCursorString.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionString.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gddrawcaptionstringlinedispmode.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCaptionStringResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawCurve.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawDashLine.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawDashOval.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawGrf.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawGrfZoom.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawImage.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawImageResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawLine.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawLineJoin.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawNodashOval.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOval.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOvalBorder.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawOvalBorderResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhyArc.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhyConditionalOval.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrf.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrfDDB.c" />
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfDDBNoCompress.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalGrfDIB.c" />
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfDIBNoCompress.c" />
+    <ClCompile Include="..\..\..\source\gdraw\GDDrawPhysicalGrfNoClipDIBNoCompress.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalLine.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalLineRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrf.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrfDDB.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalNoClipGrfDIB.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalPatternRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhysicalSolidRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPhySolidOval.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPie.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawPoly.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRectBorder.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRectBorderResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawResourceStringID.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawRRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawSolidLine.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawString.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawStringResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDDrawWideLine.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdeffect.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdeffectblendmask.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdeffectsetalpha.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDEndDraw.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDFillPoly.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDFlushScreen.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetCharHeight.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetCharWidth.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcolormask.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcurrentframebuffer.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetcursortype.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetfitimage.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetfitrect.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetlayerparam.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetNextChar.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPalette.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPixel.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetPrevChar.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetStringLength.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGetStringWidth.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgettextleading.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetvram.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdgetvramhandle.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDGlobalError.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDInceptClipRect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDInitPlatform.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDLineTo.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDLineToPoly.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDMoveTo.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDOffsetLocalOrigin.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDOpenDrawHandle.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDOvalMap.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDQueryError.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDQuitPlatform.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdreleasevramhandle.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdselectframebuffer.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetBackColor.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetBrush.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetchangepalettedata.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetClipRect.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetcolormask.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetcolormode.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetDisplay.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetDrawingMode.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetError.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillAttribute.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillColor.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFillPattern.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetfitimage.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetfitrect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetFont.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetForeColor.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetlayerparam.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetLocalMode.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoptioncolor.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoutlinecolor.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetoutputselect.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPalette.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenColor.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenDash.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenJoin.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPenSize.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetPixel.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetSimpleFont.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetSimpleFontResource.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetTextAlign.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsettextleading.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetTextMode.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetVirtualMode.c" />
+    <ClCompile Include="..\..\..\Source\GDraw\GDSetVirtualRect.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdsetvram.c" />
+    <ClCompile Include="..\..\..\source\gdraw\gdshowcaret.c" />
+    <ClCompile Include="..\..\..\source\gevent\gevent.c" />
+    <ClCompile Include="..\..\..\source\gevent\geventMS.c" />
+    <ClCompile Include="..\..\..\Source\GEvent\GTimer.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontAttribute.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontCount.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontInformation.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFGetFontUserAttribute.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFGetSize.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFLoadFont.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFReleaseFont.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFSetFontAttribute.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFSetFontUserAttribute.c" />
+    <ClCompile Include="..\..\..\Source\GFont\GFSetSize.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLClipLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLDuplicateLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLGetLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLMapLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLOffsetLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLPhysicalToVirtualLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLSetLine.c" />
+    <ClCompile Include="..\..\..\Source\GLine\GLVirtualToPhysicalLine.c" />
+    <ClCompile Include="..\..\..\source\gmemory\gmmemory.c" />
+    <ClCompile Include="..\..\..\source\gmemory\gmmemoryMS.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTDuplicatePoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTGetPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapToScreenPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTMapToVirtualPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTOffsetPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTPhysicalToVirtualPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTSetPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoint\GPTVirtualToPhysicalPoint.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPGetPoly.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPMapPoly.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPOffsetPoly.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPPhysicalToVirtualPoly.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPSetPoly.c" />
+    <ClCompile Include="..\..\..\Source\GPoly\GPVirtualToPhysicalPoly.c" />
+    <ClCompile Include="..\..\..\source\grect\gbgetbound.c" />
+    <ClCompile Include="..\..\..\source\grect\gbgetrect.c" />
+    <ClCompile Include="..\..\..\source\grect\gbsetbound.c" />
+    <ClCompile Include="..\..\..\source\grect\gbsetrect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRCheckRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRDuplicateRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GREqualRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRGetRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRInceptRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRMapRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRMapToScreenRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRMapToVirtualRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GROffsetRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRPhysicalToVirtualRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRPointInRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRResizeRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRRestRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRSetRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRShiftRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRUnionRect.c" />
+    <ClCompile Include="..\..\..\Source\GRect\GRVirtualToPhysicalRect.c" />
+    <ClCompile Include="..\..\..\source\gresource\grcloadblendmask.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadBorder.c" />
+    <ClCompile Include="..\..\..\source\gresource\grcloadchangepalettedata.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug_Unicode|Win32'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadFont.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadImage.c" />
+    <ClCompile Include="..\..\..\source\gresource\grcloadincreasetable.c" />
+    <ClCompile Include="..\..\..\source\gresource\grcloadlayer.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadLocaleFont.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadLocaleString.c" />
+    <ClCompile Include="..\..\..\source\gresource\grcloadnumbitmapdata.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadPalette.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLoadString.c" />
+    <ClCompile Include="..\..\..\Source\GResource\GRCLocale.c" />
+    <ClCompile Include="..\..\..\source\gtask\gtask.c" />
+    <ClCompile Include="..\..\..\source\util\VersionInfo.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\INCLUDE\BZRCOIF.H" />
+    <ClInclude Include="..\..\..\INCLUDE\DrawFunc.h" />
+    <ClInclude Include="..\..\..\INCLUDE\genifa.h" />
+    <ClInclude Include="..\..\..\INCLUDE\GEvent.h" />
+    <ClInclude Include="..\..\..\INCLUDE\gprivate.h" />
+    <ClInclude Include="..\..\..\include\gutility.h" />
+    <ClInclude Include="..\..\..\INCLUDE\ovalparam.h" />
+    <ClInclude Include="..\..\..\INCLUDE\RLE.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

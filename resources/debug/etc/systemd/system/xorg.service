@@ -1,0 +1,10 @@
+[Unit]
+Description=Xorg Server
+After=systemd-user-sessions.service
+
+[Service]
+ExecStart=/usr/bin/Xorg :0 -nolisten tcp
+Restart=no
+
+[Install]
+WantedBy=graphical.target

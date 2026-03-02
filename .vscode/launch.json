@@ -1,0 +1,78 @@
+{
+    // IntelliSense を使用して利用可能な属性を学べます。
+    // 既存の属性の説明をホバーして表示します。
+    // 詳細情報は次を確認してください: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+        "name": "Remote Debug (gdbserver nsv80_linux)",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/trunk/nsv80_linux/Debug_TI/nsv80_linux",
+        // "program": "${workspaceFolder}/trunk/trendproc/Debug_TI/trendproc",
+        "miDebuggerServerAddress": "192.168.250.5:2345",
+        "miDebuggerPath": "/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gdb",  // 適切なgdbパス
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}",
+        "externalConsole": false,
+        "MIMode": "gdb",
+        "setupCommands": [
+            {
+            "description": "Enable pretty-printing",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+            }
+        ],
+        "sourceFileMap": {
+            "/fr0/run": "${workspaceFolder}/trunk/nsv80_linux/Debug_TI"
+            // "/fr0/run": "${workspaceFolder}/trunk/trendproc/Debug_TI"
+        }
+        }
+        ,
+        {
+        "name": "Remote Debug (gdbserver cipcore)",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/libs/CIPCore/ARM/bin/CIPCore",
+        "miDebuggerServerAddress": "192.168.250.5:2345",
+        "miDebuggerPath": "/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gdb",  // 適切なgdbパス
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}",
+        "externalConsole": false,
+        "MIMode": "gdb",
+        "setupCommands": [
+            {
+            "description": "Enable pretty-printing",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+            }
+        ],
+        "sourceFileMap": {
+            "/fr0/fgw": "${workspaceFolder}/libs/CIPCore/ARM/bin"
+        }
+        }
+        ,
+        {
+        "name": "Remote Debug (gdbserver MEMLINK)",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/libs/FgwLinux/Release/binARM/MEMLINK",
+        "miDebuggerServerAddress": "192.168.250.5:2345",
+        "miDebuggerPath": "/opt/fsl-imx-xwayland/6.6-scarthgap/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gdb",  // 適切なgdbパス
+        "stopAtEntry": true,
+        "cwd": "${workspaceFolder}",
+        "externalConsole": false,
+        "MIMode": "gdb",
+        "setupCommands": [
+            {
+            "description": "Enable pretty-printing",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+            }
+        ],
+        "sourceFileMap": {
+            "/fr0/fgw": "${workspaceFolder}/libs/FgwLinux/Release/binARM/"
+        }
+        }
+    ]
+}

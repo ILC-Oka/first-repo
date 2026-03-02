@@ -1,0 +1,13 @@
+# versionファイル作成用
+# ここにリリース日とハッシュ値を記載して
+# make_version.shを実行することでversionファイルが更新される
+
+# リリース日付
+Date=
+# アプリハッシュ
+AppHash=
+# OSハッシュ
+OSVersion=
+
+
+
